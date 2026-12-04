@@ -1,10 +1,10 @@
 {
  "meta": {
-  "gerado_em": "2026-12-04T01:38:51+00:00",
+  "gerado_em": "2026-12-04T23:14:34+00:00",
   "versao": "1.0.0",
   "ambiente": "demo (dados fictícios)",
-  "python": "3.12.3",
-  "duracao_s": 0.173,
+  "python": "3.12.16",
+  "duracao_s": 0.202,
   "tolerancia_valor": 0.01,
   "tolerancia_dias": 3
  },
@@ -48,15 +48,15 @@
  "etapas": [
   {
    "id": "leitura",
-   "ms": 14.2
+   "ms": 11.0
   },
   {
    "id": "conciliacao",
-   "ms": 18.8
+   "ms": 16.2
   },
   {
    "id": "entrega",
-   "ms": 140.3
+   "ms": 174.9
   }
  ],
  "divergencias": [
@@ -428,7 +428,7 @@
  "entregas": [
   {
    "nome": "Relatório",
-   "detalhe": "conciliacao.xlsx · 27 KB",
+   "detalhe": "conciliacao.xlsx · 26 KB",
    "status": "gerado"
   },
   {
@@ -450,64 +450,64 @@
    "msg": "job conciliacao.py iniciado (v1.0.0)"
   },
   {
-   "t": 0.007,
+   "t": 0.005,
    "etapa": "leitura",
    "nivel": "info",
    "msg": "erp: 404 registros carregados (erp.csv)"
   },
   {
-   "t": 0.011,
+   "t": 0.009,
    "etapa": "leitura",
    "nivel": "info",
    "msg": "extrato: 399 registros carregados (extrato.csv)"
   },
   {
-   "t": 0.012,
+   "t": 0.01,
    "etapa": "leitura",
    "nivel": "info",
    "msg": "ajustes: 6 registros carregados (ajustes.csv)"
   },
   {
-   "t": 0.033,
+   "t": 0.027,
    "etapa": "conciliacao",
    "nivel": "info",
    "msg": "passo 1 (documento): 351 conciliados"
   },
   {
-   "t": 0.033,
+   "t": 0.027,
    "etapa": "conciliacao",
    "nivel": "info",
    "msg": "passo 2 (valor + data): 32 conciliados por aproximação"
   },
   {
-   "t": 0.033,
+   "t": 0.027,
    "etapa": "conciliacao",
    "nivel": "aviso",
    "msg": "26 divergências, 3 já justificadas pela tesouraria"
   },
   {
-   "t": 0.171,
+   "t": 0.2,
    "etapa": "entrega",
    "nivel": "info",
-   "msg": "conciliacao.xlsx gerado (27 KB)"
+   "msg": "conciliacao.xlsx gerado (26 KB)"
   },
   {
-   "t": 0.173,
+   "t": 0.202,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "e-mail: simulado (sem SMTP_HOST) · veja output/email_preview.html"
   },
   {
-   "t": 0.173,
+   "t": 0.202,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "slack: simulado (sem SLACK_WEBHOOK_URL)"
   },
   {
-   "t": 0.173,
+   "t": 0.202,
    "etapa": "entrega",
    "nivel": "info",
-   "msg": "job finalizado em 0.173 s"
+   "msg": "job finalizado em 0.202 s"
   }
  ]
 }
