@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FinOps Automation · Conciliação bancária</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f3f5f9;--sf:#fff;--sf2:#f7f8fc;--bd:#e2e6f0;--tx:#16192b;--mut:#5f6784;--ac:#3a4fd8;--acs:#e8ebff;--ok:#12805a;--oks:#e3f5ed;--wa:#b4620a;--was:#fdf0dd;--er:#c2323a;--ers:#fdeaec;--code:#10142a;--cx:#d8dcf0;--ck:#ff9db8;--cs:#9be3a8;--cf:#8fb8ff;--cc:#7f8bb3;--sh:0 1px 2px rgba(20,25,60,.06),0 4px 14px rgba(20,25,60,.05)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e1c;--sf:#141935;--sf2:#10142b;--bd:#262d52;--tx:#e8ebf8;--mut:#98a1c8;--ac:#8ea6ff;--acs:#1f2850;--ok:#59d19a;--oks:#12291f;--wa:#ffb86b;--was:#2b2013;--er:#ff8d95;--ers:#2e1519;--code:#080b19;--sh:none}}
+:root[data-theme="dark"]{--bg:#0b0e1c;--sf:#141935;--sf2:#10142b;--bd:#262d52;--tx:#e8ebf8;--mut:#98a1c8;--ac:#8ea6ff;--acs:#1f2850;--ok:#59d19a;--oks:#12291f;--wa:#ffb86b;--was:#2b2013;--er:#ff8d95;--ers:#2e1519;--code:#080b19;--sh:none}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 22px;background:var(--sf);border-bottom:1px solid var(--bd)}
+.logo{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--ac),#7a5af8);display:grid;place-items:center;color:#fff;font-weight:800}
+.top h1{font-size:1.05rem;margin:0;line-height:1.2}.top small{color:var(--mut);display:block;font-size:.78rem}
+.sp{flex:1}
+.chip{font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--acs);color:var(--ac);letter-spacing:.03em}
+.pill{font-size:.78rem;font-weight:700;padding:5px 12px;border-radius:99px;background:var(--sf2);color:var(--mut);border:1px solid var(--bd)}
+.pill.run{background:var(--was);color:var(--wa);border-color:transparent}.pill.ok{background:var(--oks);color:var(--ok);border-color:transparent}
+button,select{font:inherit;font-size:.86rem;border-radius:9px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);padding:8px 14px;cursor:pointer}
+button.pr{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:700}
+:root:not([data-theme="light"]) button.pr{color:#0b0e1c}
+button:disabled{opacity:.5;cursor:default}
+main{max-width:1240px;margin:0 auto;padding:20px 22px 40px}
+.pipe{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-bottom:16px}
+.stage{position:relative;background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;box-shadow:var(--sh);margin-right:26px;transition:border-color .3s,box-shadow .3s}
+.stage:last-child{margin-right:0}
+.stage:not(:last-child)::after{content:"";position:absolute;right:-26px;top:50%;width:26px;height:3px;background:var(--bd);transform:translateY(-50%)}
+.stage.active:not(:last-child)::after{background:linear-gradient(90deg,var(--bd) 0,var(--ac) 50%,var(--bd) 100%);background-size:200% 100%;animation:flow .9s linear infinite}
+.stage.done:not(:last-child)::after{background:var(--ok)}
+@keyframes flow{to{background-position:-200% 0}}
+.stage.active{border-color:var(--ac);box-shadow:0 0 0 3px var(--acs)}
+.stage.done{border-color:var(--ok)}
+.sn{display:flex;align-items:center;gap:10px}
+.num{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:800;background:var(--sf2);color:var(--mut);border:1px solid var(--bd);flex:none}
+.active .num{background:var(--ac);color:#fff;border-color:var(--ac)}.done .num{background:var(--ok);color:#fff;border-color:var(--ok)}
+.stage h3{margin:0;font-size:.95rem}.stage p{margin:6px 0 10px;font-size:.8rem;color:var(--mut);min-height:2.4em}
+.pb{height:6px;background:var(--sf2);border-radius:9px;overflow:hidden;border:1px solid var(--bd)}.pb i{display:block;height:100%;width:0;background:var(--ac);transition:width .2s}.done .pb i{background:var(--ok)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:16px;box-shadow:var(--sh)}
+.kpi small{color:var(--mut);font-size:.76rem;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+.kpi b{display:block;font-size:1.8rem;line-height:1.2;margin-top:4px}
+.kpi.w b{color:var(--wa)}.kpi.g b{color:var(--ok)}
+.cols{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+.card h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0 0 12px}
+.srcs,.outs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.it{border:1px solid var(--bd);background:var(--sf2);border-radius:11px;padding:10px 12px;transition:all .3s}
+.it b{font-size:.85rem;display:block}.it span{font-size:.74rem;color:var(--mut);display:block}
+.it .pb{margin-top:8px;height:5px}
+.it.on{border-color:var(--ac)}.it.ok{border-color:var(--ok);background:var(--oks)}.it.ok b::after{content:" ✓";color:var(--ok)}
+.tw{overflow-x:auto;max-height:290px;overflow-y:auto}
+table{width:100%;border-collapse:collapse;font-size:.82rem}
+th{position:sticky;top:0;background:var(--sf);text-align:left;color:var(--mut);font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;padding:8px;border-bottom:1px solid var(--bd)}
+td{padding:7px 8px;border-bottom:1px solid var(--bd);white-space:nowrap}
+tr.new{animation:in .5s}@keyframes in{from{background:var(--was);transform:translateX(-6px);opacity:0}to{background:transparent;opacity:1}}
+.tg{font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--was);color:var(--wa)}.tg.r{background:var(--ers);color:var(--er)}
+.empty{color:var(--mut);font-size:.84rem;padding:18px;text-align:center}
+.code{background:var(--code);border-radius:11px;padding:10px 0;font:12.5px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--cx);overflow-x:auto}
+.ln{padding:0 14px;white-space:pre;border-left:3px solid transparent;opacity:.5;transition:all .25s}
+.ln.on{opacity:1;background:rgba(142,166,255,.16);border-left-color:#8ea6ff}
+.k{color:var(--ck)}.s{color:var(--cs)}.f{color:var(--cf)}.c{color:var(--cc);font-style:italic}
+.tr{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--acs);color:var(--tx);font-size:.84rem;min-height:3.4em}
+.tr b{color:var(--ac)}
+.log{background:var(--code);border-radius:11px;padding:10px 14px;height:150px;overflow-y:auto;font:12.5px/1.6 ui-monospace,Menlo,Consolas,monospace;color:#7fe0a8;margin-top:12px}
+.log div span{color:#6b76a6;margin-right:8px}.log .w{color:#ffcc80}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.cmp div{border-radius:11px;padding:12px;text-align:center}.cmp b{font-size:1.4rem;display:block}
+.m{background:var(--ers);color:var(--er)}.a{background:var(--oks);color:var(--ok)}
+.note{margin-top:18px;color:var(--mut);font-size:.78rem;text-align:center}
+@media(max-width:980px){.pipe{grid-template-columns:1fr 1fr;gap:12px}.stage{margin-right:0}.stage::after{display:none!important}.kpis{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}}
+@media(max-width:560px){.srcs,.outs{grid-template-columns:1fr}.pipe{grid-template-columns:1fr}main{padding:14px}.top{padding:12px 14px}}
+.tg.g{background:var(--oks);color:var(--ok)}
+</style>
+</head>
+<body>
+<div class="top">
+<div class="logo">F</div>
+<div><h1>FinOps Automation</h1><small id="meta">Conciliação bancária diária · conciliacao.py</small></div>
+<span class="chip">PRODUÇÃO</span>
+<div class="sp"></div>
+<span class="chip" id="clock">cron 0 8 * * *</span>
+<span class="pill" id="status">Ocioso</span>
+<select id="spd" aria-label="Velocidade"><option value="1">1× velocidade</option><option value="2">2×</option><option value="4">4×</option></select>
+<button class="pr" id="go">▶ Executar agora</button>
+</div>
+<main>
+<div class="pipe">
+<div class="stage" id="s0"><div class="sn"><span class="num">1</span><h3>Gatilho</h3></div><p id="p0">Agendador aguarda 08:00.</p><div class="pb"><i></i></div></div>
+<div class="stage" id="s1"><div class="sn"><span class="num">2</span><h3>Leitura e validação</h3></div><p id="p1">ERP, extrato e planilha.</p><div class="pb"><i></i></div></div>
+<div class="stage" id="s2"><div class="sn"><span class="num">3</span><h3>Conciliação</h3></div><p id="p2">Compara lançamento a lançamento.</p><div class="pb"><i></i></div></div>
+<div class="stage" id="s3"><div class="sn"><span class="num">4</span><h3>Entrega</h3></div><p id="p3">Relatório, e-mail e alerta.</p><div class="pb"><i></i></div></div>
+</div>
+<div class="kpis">
+<div class="card kpi"><small>Registros lidos</small><b id="k1">0</b></div>
+<div class="card kpi g"><small>Conciliados</small><b id="k2">0</b></div>
+<div class="card kpi w"><small>Divergências pendentes</small><b id="k3">0</b></div>
+<div class="card kpi"><small>Tempo de execução</small><b id="k4">0 s</b></div>
+</div>
+<div class="cols">
+<div>
+<div class="card" style="margin-bottom:16px">
+<h2>Fontes de dados (entrada)</h2>
+<div class="srcs">
+<div class="it" id="i0"><b>ERP</b><span></span><div class="pb"><i></i></div></div>
+<div class="it" id="i1"><b>Extrato</b><span></span><div class="pb"><i></i></div></div>
+<div class="it" id="i2"><b>Ajustes</b><span></span><div class="pb"><i></i></div></div>
+</div>
+<h2>Entregas (saída)</h2>
+<div class="outs">
+<div class="it" id="o0"><b>Relatório</b><span>conciliacao.xlsx · 84 KB</span></div>
+<div class="it" id="o1"><b>E-mail</b><span>3 destinatários</span></div>
+<div class="it" id="o2"><b>Alerta</b><span>canal #financeiro</span></div>
+</div>
+<div class="cmp"><div class="m"><b>~3 h</b>manual (estimativa)</div><div class="a"><b id="real">—</b>execução real</div></div>
+</div>
+<div class="card">
+<h2>Divergências encontradas</h2>
+<div class="tw"><table><thead><tr><th>ID</th><th>Tipo</th><th>ERP</th><th>Banco</th><th>Ação</th></tr></thead><tbody id="tb"></tbody></table>
+<div class="empty" id="em">Nenhuma divergência até o momento.</div></div>
+</div>
+</div>
+<div class="card">
+<h2>O código por trás (Python)</h2>
+<div class="code" id="code"></div>
+<div class="tr" id="tr"><b>Em português:</b> clique em Executar e acompanhe qual linha do código está trabalhando em cada etapa.</div>
+<h2 style="margin-top:16px">Log de execução</h2>
+<div class="log" id="log"></div>
+</div>
+</div>
+<p class="note">Dados fictícios. A execução em Python é real: a animação reproduz o log e os números do resultado.json gerado pelo pipeline.</p>
+</main>
+<!--DATA_START-->
+<script id="embedded" type="application/json">{"meta": {"gerado_em": "2026-12-04T01:38:51+00:00", "versao": "1.0.0", "ambiente": "demo (dados fictícios)", "python": "3.12.3", "duracao_s": 0.173, "tolerancia_valor": 0.01, "tolerancia_dias": 3}, "fontes": [{"nome": "ERP / Sistema", "arquivo": "erp.csv", "registros": 404}, {"nome": "Extrato bancário", "arquivo": "extrato.csv", "registros": 399}, {"nome": "Planilha de ajustes", "arquivo": "ajustes.csv", "registros": 6}], "kpis": {"conciliados": 383, "conciliados_por_documento": 351, "conciliados_por_aproximacao": 32, "divergencias_total": 26, "divergencias": 23, "justificadas": 3, "taxa_conciliacao": 93.6, "valor_em_risco": 50573.96, "registros_lidos": 809}, "por_status": {"Conciliado": 351, "Conciliado (aproximação)": 32, "Valor divergente": 8, "Ausente no extrato": 6, "Ausente no ERP": 5, "Duplicado no ERP": 4, "Data divergente": 3}, "etapas": [{"id": "leitura", "ms": 14.2}, {"id": "conciliacao", "ms": 18.8}, {"id": "entrega", "ms": 140.3}], "divergencias": [{"documento": "DOC100183", "tipo": "Duplicado no ERP", "severidade": "alta", "parte": "Energia Sul", "descricao": "Utilidades", "erp": -8952.08, "banco": null, "diferenca": null, "data_erp": "17/11/2026", "data_banco": null, "justificada": false, "motivo": ""}, {"documento": "DOC100367", "tipo": "Duplicado no ERP", "severidade": "alta", "parte": "Contábil Associados", "descricao": "Compra de insumos", "erp": -8912.88, "banco": null, "diferenca": null, "data_erp": "08/11/2026", "data_banco": null, "justificada": false, "motivo": ""}, {"documento": "DOC100004", "tipo": "Ausente no extrato", "severidade": "alta", "parte": "Eco Energia", "descricao": "Recebimento NF", "erp": 6848.56, "banco": null, "diferenca": null, "data_erp": "06/11/2026", "data_banco": null, "justificada": false, "motivo": ""}, {"documento": "DOC100078", "tipo": "Ausente no extrato", "severidade": "alta", "parte": "Limpe Bem Facilities", "descricao": "Utilidades", "erp": -5670.6, "banco": null, "diferenca": null, "data_erp": "09/11/2026", "data_banco": null, "justificada": false, "motivo": ""}, {"documento": "DOC100052", "tipo": "Duplicado no ERP", "severidade": "alta", "parte": "Fênix Têxtil", "descricao": "Contrato mensal", "erp": 5008.52, "banco": null, "diferenca": null, "data_erp": "14/11/2026", "data_banco": null, "justificada": false, "motivo": ""}, {"documento": "DOC100229", "tipo": "Ausente no extrato", "severidade": "alta", "parte": "Contábil Associados", "descricao": "Compra de insumos", "erp": -4843.38, "banco": null, "diferenca": null, "data_erp": "10/11/2026", "data_banco": null, "justificada": false, "motivo": ""}, {"documento": "DOC100389", "tipo": "Ausente no extrato", "severidade": "alta", "parte": "Delta Farma", "descricao": "Venda a prazo", "erp": 2882.51, "banco": null, "diferenca": null, "data_erp": "13/11/2026", "data_banco": null, "justificada": false, "motivo": ""}, {"documento": "DOC100272", "tipo": "Duplicado no ERP", "severidade": "alta", "parte": "Limpe Bem Facilities", "descricao": "Compra de insumos", "erp": -1524.75, "banco": null, "diferenca": null, "data_erp": "30/11/2026", "data_banco": null, "justificada": false, "motivo": ""}, {"documento": "DOC100019", "tipo": "Ausente no extrato", "severidade": "alta", "parte": "Eco Energia", "descricao": "Venda a prazo", "erp": 1490.77, "banco": null, "diferenca": null, "data_erp": "01/11/2026", "data_banco": null, "justificada": false, "motivo": ""}, {"documento": "DOC100178", "tipo": "Data divergente", "severidade": "baixa", "parte": "Girassol Agro", "descricao": "Contrato mensal", "erp": 1093.75, "banco": 1093.75, "diferenca": 0.0, "data_erp": "03/11/2026", "data_banco": "12/11/2026", "justificada": false, "motivo": ""}, {"documento": "DOC100368", "tipo": "Data divergente", "severidade": "baixa", "parte": "Aço Brasil Ind.", "descricao": "Pagamento NF", "erp": -914.02, "banco": -914.02, "diferenca": 0.0, "data_erp": "13/11/2026", "data_banco": "23/11/2026", "justificada": false, "motivo": ""}, {"documento": "DOC100242", "tipo": "Valor divergente", "severidade": "alta", "parte": "Girassol Agro", "descricao": "Recebimento NF", "erp": 5564.1, "banco": 5015.23, "diferenca": -548.87, "data_erp": "08/11/2026", "data_banco": "09/11/2026", "justificada": false, "motivo": ""}, {"documento": "DOC100063", "tipo": "Valor divergente", "severidade": "alta", "parte": "Girassol Agro", "descricao": "Recebimento NF", "erp": 4717.69, "banco": 4173.36, "diferenca": -544.33, "data_erp": "26/11/2026", "data_banco": "28/11/2026", "justificada": false, "motivo": ""}, {"documento": "DOC100394", "tipo": "Valor divergente", "severidade": "média", "parte": "Gráfica Impressão", "descricao": "Pagamento NF", "erp": -4085.68, "banco": -4342.62, "diferenca": -256.94, "data_erp": "20/11/2026", "data_banco": "22/11/2026", "justificada": false, "motivo": ""}, {"documento": "DOC100152", "tipo": "Valor divergente", "severidade": "média", "parte": "Alfa Varejo S.A.", "descricao": "Venda a prazo", "erp": 8118.79, "banco": 7863.03, "diferenca": -255.76, "data_erp": "22/11/2026", "data_banco": "22/11/2026", "justificada": false, "motivo": ""}, {"documento": "DOC100372", "tipo": "Data divergente", "severidade": "baixa", "parte": "TransRápido Fretes", "descricao": "Serviço prestado", "erp": -219.67, "banco": -219.67, "diferenca": 0.0, "data_erp": "07/11/2026", "data_banco": "16/11/2026", "justificada": false, "motivo": ""}, {"documento": "DOC100353", "tipo": "Valor divergente", "severidade": "média", "parte": "Contábil Associados", "descricao": "Compra de insumos", "erp": -6284.99, "banco": -6073.91, "diferenca": 211.08, "data_erp": "23/11/2026", "data_banco": "24/11/2026", "justificada": false, "motivo": ""}, {"documento": "DOC100080", "tipo": "Valor divergente", "severidade": "média", "parte": "Delta Farma", "descricao": "Venda a prazo", "erp": 6270.03, "banco": 6074.15, "diferenca": -195.88, "data_erp": "23/11/2026", "data_banco": "23/11/2026", "justificada": false, "motivo": ""}, {"documento": "(sem doc)", "tipo": "Ausente no ERP", "severidade": "média", "parte": "", "descricao": "JUROS CHEQUE ESPECIAL", "erp": null, "banco": -88.14, "diferenca": null, "data_erp": null, "data_banco": "25/11/2026", "justificada": false, "motivo": ""}, {"documento": "(sem doc)", "tipo": "Ausente no ERP", "severidade": "média", "parte": "", "descricao": "TARIFA MANUTENCAO CONTA", "erp": null, "banco": -49.9, "diferenca": null, "data_erp": null, "data_banco": "21/11/2026", "justificada": false, "motivo": ""}, {"documento": "(sem doc)", "tipo": "Ausente no ERP", "severidade": "média", "parte": "", "descricao": "IOF OPERACAO", "erp": null, "banco": -31.27, "diferenca": null, "data_erp": null, "data_banco": "23/11/2026", "justificada": false, "motivo": ""}, {"documento": "(sem doc)", "tipo": "Ausente no ERP", "severidade": "média", "parte": "", "descricao": "TARIFA TED", "erp": null, "banco": -17.8, "diferenca": null, "data_erp": null, "data_banco": "14/11/2026", "justificada": false, "motivo": ""}, {"documento": "(sem doc)", "tipo": "Ausente no ERP", "severidade": "média", "parte": "", "descricao": "TARIFA PIX", "erp": null, "banco": -12.5, "diferenca": null, "data_erp": null, "data_banco": "17/11/2026", "justificada": false, "motivo": ""}, {"documento": "DOC100187", "tipo": "Ausente no extrato", "severidade": "alta", "parte": "Contábil Associados", "descricao": "Pagamento NF", "erp": -893.73, "banco": null, "diferenca": null, "data_erp": "03/11/2026", "data_banco": null, "justificada": true, "motivo": "Pagamento em trânsito (compensa em D+1)"}, {"documento": "DOC100066", "tipo": "Valor divergente", "severidade": "alta", "parte": "Gráfica Impressão", "descricao": "Serviço prestado", "erp": -5025.36, "banco": -5598.52, "diferenca": -573.16, "data_erp": "07/11/2026", "data_banco": "09/11/2026", "justificada": true, "motivo": "Desconto financeiro aprovado"}, {"documento": "DOC100266", "tipo": "Valor divergente", "severidade": "média", "parte": "TransRápido Fretes", "descricao": "Serviço prestado", "erp": -4618.1, "banco": -4318.78, "diferenca": 299.32, "data_erp": "04/11/2026", "data_banco": "04/11/2026", "justificada": true, "motivo": "Juros de mora negociados"}], "entregas": [{"nome": "Relatório", "detalhe": "conciliacao.xlsx · 27 KB", "status": "gerado"}, {"nome": "E-mail", "detalhe": "simulado (sem SMTP_HOST)", "status": "ok"}, {"nome": "Alerta", "detalhe": "simulado (sem SLACK_WEBHOOK_URL)", "status": "ok"}], "eventos": [{"t": 0.0, "etapa": "gatilho", "nivel": "info", "msg": "job conciliacao.py iniciado (v1.0.0)"}, {"t": 0.007, "etapa": "leitura", "nivel": "info", "msg": "erp: 404 registros carregados (erp.csv)"}, {"t": 0.011, "etapa": "leitura", "nivel": "info", "msg": "extrato: 399 registros carregados (extrato.csv)"}, {"t": 0.012, "etapa": "leitura", "nivel": "info", "msg": "ajustes: 6 registros carregados (ajustes.csv)"}, {"t": 0.033, "etapa": "conciliacao", "nivel": "info", "msg": "passo 1 (documento): 351 conciliados"}, {"t": 0.033, "etapa": "conciliacao", "nivel": "info", "msg": "passo 2 (valor + data): 32 conciliados por aproximação"}, {"t": 0.033, "etapa": "conciliacao", "nivel": "aviso", "msg": "26 divergências, 3 já justificadas pela tesouraria"}, {"t": 0.171, "etapa": "entrega", "nivel": "info", "msg": "conciliacao.xlsx gerado (27 KB)"}, {"t": 0.173, "etapa": "entrega", "nivel": "info", "msg": "e-mail: simulado (sem SMTP_HOST) · veja output/email_preview.html"}, {"t": 0.173, "etapa": "entrega", "nivel": "info", "msg": "slack: simulado (sem SLACK_WEBHOOK_URL)"}, {"t": 0.173, "etapa": "entrega", "nivel": "info", "msg": "job finalizado em 0.173 s"}]}</script>
+<!--DATA_END-->
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+var CODE=[
+["# agendado: todo dia 08:00 (GitHub Actions / cron)",0],
+["erp = pd.read_csv(\"data/erp.csv\")",1],
+["banco = pd.read_csv(\"data/extrato.csv\")",1],
+["validar(erp, banco)   # colunas, datas e valores",1],
+["# passo 1: casar pelo número do documento",2],
+["# passo 2: sem documento → mesmo valor, data ±3 dias",2],
+["resultado = conciliar(erp, banco)",2],
+["resultado.to_excel(\"output/conciliacao.xlsx\")",3],
+["enviar_email(resultado)",3],
+["alertar_slack(resultado)",3]];
+var TR=[
+"<b>Em português:</b> um agendador dispara o script sozinho às 08:00. Ninguém precisa apertar nada.",
+"<b>Em português:</b> lê os arquivos do ERP e do banco como tabelas e valida: colunas existem? datas e valores são válidos?",
+"<b>Em português:</b> primeiro casa cada lançamento pelo número do documento; o que sobrar tenta casar por valor igual e data próxima. O resto vira divergência.",
+"<b>Em português:</b> salva o relatório em Excel, envia por e-mail e avisa o time no Slack (ou simula, se não houver credenciais).",
+"<b>Concluído:</b> o script terminou e fica pronto para rodar de novo amanhã, igual."];
+function hl(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/(#.*$)|("[^"]*")|\b([a-z_]+)(?=\()/g,function(m,c,s,f){return c?'<span class="c">'+c+'</span>':s?'<span class="s">'+s+'</span>':'<span class="f">'+f+'</span>'})}
+$("#code").innerHTML=CODE.map(function(l){return '<div class="ln" data-s="'+l[1]+'">'+hl(l[0])+'</div>'}).join("");
+var D=null,speed=1,tok=0,running=false;
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms/speed)})}
+function nf(n){return n.toLocaleString("pt-BR")}
+function brl(v){return v==null?"—":v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"})}
+function fd(s){return s.toLocaleString("pt-BR",{maximumFractionDigits:2})+" s"}
+function stage(i,st,msg){var e=$("#s"+i);e.classList.toggle("active",st=="a");e.classList.toggle("done",st=="d");if(msg)$("#p"+i).textContent=msg}
+function bar(sel,p){$(sel+" .pb i").style.width=p+"%"}
+function mark(i){document.querySelectorAll(".ln").forEach(function(l){l.classList.toggle("on",+l.dataset.s===i)});$("#tr").innerHTML=TR[i]}
+function log(m,w){var d=document.createElement("div");d.innerHTML='<span>'+new Date().toLocaleTimeString("pt-BR")+'</span>';d.appendChild(document.createTextNode(m));if(w)d.className="w";var L=$("#log");L.appendChild(d);L.scrollTop=L.scrollHeight}
+function setT(p){$("#k4").textContent=fd(p*D.meta.duracao_s)}
+function ev(et){return D.eventos.filter(function(e){return e.etapa==et})}
+function fill(){
+ D.fontes.forEach(function(f,i){var e=$("#i"+i);e.querySelector("b").textContent=f.nome;e.querySelector("span").textContent=nf(f.registros)+" registros · "+f.arquivo});
+ D.entregas.forEach(function(x,i){var e=$("#o"+i);e.querySelector("b").textContent=x.nome;e.querySelector("span").textContent=x.detalhe});
+ $("#real").textContent=fd(D.meta.duracao_s);
+ $("#meta").textContent="v"+D.meta.versao+" · gerado em "+new Date(D.meta.gerado_em).toLocaleString("pt-BR")}
+function reset(){
+ document.querySelectorAll(".stage").forEach(function(s){s.classList.remove("active","done");s.querySelector(".pb i").style.width="0"});
+ document.querySelectorAll(".it").forEach(function(s){s.classList.remove("on","ok");var b=s.querySelector(".pb i");if(b)b.style.width="0"});
+ ["Agendador aguarda 08:00.","Lendo ERP, extrato e ajustes.","Compara lançamento a lançamento.","Relatório, e-mail e alerta."].forEach(function(t,i){$("#p"+i).textContent=t});
+ $("#tb").innerHTML="";$("#em").style.display="";$("#log").innerHTML="";
+ ["#k1","#k2","#k3"].forEach(function(k){$(k).textContent="0"});$("#k4").textContent="0 s";
+ document.querySelectorAll(".ln").forEach(function(l){l.classList.remove("on")})}
+function row(d){
+ var tr=document.createElement("tr");tr.className="new";
+ tr.innerHTML="<td></td><td><span class=\"tg"+(d.justificada?" g":d.severidade=="alta"?" r":"")+"\"></span></td><td>"+brl(d.erp)+"</td><td>"+brl(d.banco)+"</td><td>"+(d.justificada?"Justificada":"Revisar")+"</td>";
+ tr.children[0].textContent=d.documento;tr.querySelector(".tg").textContent=d.tipo;tr.title=d.justificada?d.motivo:d.parte+" · "+d.descricao;
+ $("#tb").appendChild(tr);$("#em").style.display="none";var w=$(".tw");w.scrollTop=w.scrollHeight}
+async function run(){
+ if(running||!D)return;running=true;var my=++tok;
+ var W=async function(ms){await sleep(ms);if(my!==tok)throw 0};
+ var K=D.kpis,ms=function(id){var e=D.etapas.filter(function(x){return x.id==id})[0];return e?" em "+fd(e.ms/1000):""};
+ $("#go").disabled=true;reset();
+ var st=$("#status");st.className="pill run";st.textContent="Executando";
+ try{
+  mark(0);stage(0,"a","Gatilho 08:00 acionado.");log("scheduler: job conciliacao.py disparado");
+  for(var p=0;p<=100;p+=20){bar("#s0",p);await W(140)}
+  log("python "+D.meta.python+" · "+D.meta.ambiente);stage(0,"d");
+  mark(1);stage(1,"a","Lendo 3 fontes de dados…");
+  var tot=0,all=D.fontes.reduce(function(a,f){return a+f.registros},0);
+  for(var i=0;i<3;i++){
+   var f=D.fontes[i];$("#i"+i).classList.add("on");
+   for(var q=1;q<=10;q++){bar("#i"+i,q*10);tot+=f.registros/10;$("#k1").textContent=nf(Math.round(tot));bar("#s1",(i*10+q)/30*100);setT(.3*(i*10+q)/30);await W(60)}
+   $("#i"+i).classList.replace("on","ok")}
+  ev("leitura").forEach(function(e){log(e.msg,e.nivel=="aviso")});await W(250);
+  stage(1,"d","Fontes validadas"+ms("leitura")+".");
+  mark(2);stage(2,"a","Passo 1: documento · Passo 2: valor + data…");
+  var R=D.divergencias,shown=0,pend=0,T=40;
+  for(var t=1;t<=T;t++){
+   $("#k2").textContent=nf(Math.round(K.conciliados*t/T));bar("#s2",t/T*100);setT(.3+.5*t/T);
+   var want=Math.floor(R.length*t/T);
+   while(shown<want){var d=R[shown];row(d);shown++;if(!d.justificada){pend++;$("#k3").textContent=pend}}
+   await W(80)}
+  ev("conciliacao").forEach(function(e){log(e.msg,e.nivel=="aviso")});
+  stage(2,"d",nf(K.conciliados)+" conciliados · "+K.divergencias+" pendentes"+ms("conciliacao")+".");
+  mark(3);stage(3,"a","Gerando entregas…");
+  var E=ev("entrega");
+  for(var j=0;j<3;j++){$("#o"+j).classList.add("on");await W(450);$("#o"+j).classList.replace("on","ok");log(E[j]?E[j].msg:"entrega "+(j+1)+" concluída");bar("#s3",(j+1)/3*100);setT(.8+.2*(j+1)/3)}
+  stage(3,"d","Tudo entregue"+ms("entrega")+".");mark(4);setT(1);
+  log("job finalizado em "+fd(D.meta.duracao_s)+" · taxa de conciliação "+K.taxa_conciliacao+"% · valor em risco "+brl(K.valor_em_risco));
+  st.className="pill ok";st.textContent="Concluído";
+ }catch(e){}
+ if(my===tok){running=false;$("#go").disabled=false;$("#go").textContent="↻ Executar novamente"}
+}
+$("#go").onclick=run;
+$("#spd").onchange=function(){speed=+this.value};
+fetch("resultado.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()})
+ .catch(function(){return JSON.parse($("#embedded").textContent)})
+ .then(function(j){D=j;fill();setTimeout(run,500)});
+})();
+</script>
+</body>
+</html>

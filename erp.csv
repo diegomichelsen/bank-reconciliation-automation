@@ -1,0 +1,405 @@
+id_lancamento,documento,data,tipo,parte,descricao,centro_custo,valor
+L00019,DOC100019,2026-11-01,Entrada,Eco Energia,Venda a prazo,TI,1490.77
+L00089,DOC100089,2026-11-01,Entrada,Brisa Alimentos,Contrato mensal,Operações,439.1
+L00110,DOC100110,2026-11-01,Saída,TransRápido Fretes,Utilidades,RH,995.08
+L00132,DOC100132,2026-11-01,Saída,CloudNet Serviços,Compra de insumos,RH,2851.89
+L00176,DOC100176,2026-11-01,Entrada,Cobalto Logística,Recebimento NF,Operações,5976.63
+L00180,DOC100180,2026-11-01,Saída,Limpe Bem Facilities,Utilidades,Comercial,5818.6
+L00223,DOC100223,2026-11-01,Saída,Aço Brasil Ind.,Utilidades,TI,4615.72
+L00362,DOC100362,2026-11-01,Saída,CloudNet Serviços,Pagamento NF,Operações,6387.95
+L00363,DOC100363,2026-11-01,Saída,Papelaria Central,Utilidades,Comercial,5960.82
+L00387,DOC100387,2026-11-01,Saída,Contábil Associados,Pagamento NF,Financeiro,1288.57
+L00028,DOC100028,2026-11-02,Entrada,Alfa Varejo S.A.,Recebimento NF,TI,681.21
+L00111,DOC100111,2026-11-02,Saída,Contábil Associados,Serviço prestado,TI,1724.52
+L00167,DOC100167,2026-11-02,Entrada,Girassol Agro,Recebimento NF,TI,1326.81
+L00244,DOC100244,2026-11-02,Saída,Papelaria Central,Utilidades,Financeiro,7870.12
+L00248,DOC100248,2026-11-02,Entrada,Horizonte Tech,Recebimento NF,Operações,2697.51
+L00282,DOC100282,2026-11-02,Entrada,Horizonte Tech,Recebimento NF,TI,1336.63
+L00323,DOC100323,2026-11-02,Saída,Limpe Bem Facilities,Serviço prestado,Comercial,6259.5
+L00002,DOC100002,2026-11-03,Saída,Aço Brasil Ind.,Utilidades,Operações,363.5
+L00039,DOC100039,2026-11-03,Saída,TransRápido Fretes,Pagamento NF,Operações,8650.15
+L00118,DOC100118,2026-11-03,Entrada,Eco Energia,Contrato mensal,Operações,7747.69
+L00159,DOC100159,2026-11-03,Saída,Papelaria Central,Serviço prestado,TI,6612.65
+L00162,DOC100162,2026-11-03,Saída,Energia Sul,Pagamento NF,Operações,4257.52
+L00178,DOC100178,2026-11-03,Entrada,Girassol Agro,Contrato mensal,Financeiro,1093.75
+L00187,DOC100187,2026-11-03,Saída,Contábil Associados,Pagamento NF,Comercial,893.73
+L00212,DOC100212,2026-11-03,Saída,Energia Sul,Serviço prestado,Financeiro,1426.54
+L00213,DOC100213,2026-11-03,Saída,Limpe Bem Facilities,Pagamento NF,TI,3219.32
+L00214,DOC100214,2026-11-03,Saída,Papelaria Central,Serviço prestado,Comercial,7498.73
+L00235,DOC100235,2026-11-03,Entrada,Fênix Têxtil,Recebimento NF,TI,3524.6
+L00243,DOC100243,2026-11-03,Entrada,Brisa Alimentos,Contrato mensal,RH,8773.92
+L00289,DOC100289,2026-11-03,Saída,CloudNet Serviços,Serviço prestado,Financeiro,5014.75
+L00320,DOC100320,2026-11-03,Saída,Gráfica Impressão,Utilidades,Financeiro,4676.3
+L00330,DOC100330,2026-11-03,Entrada,Delta Farma,Contrato mensal,RH,5281.68
+L00340,DOC100340,2026-11-03,Saída,Gráfica Impressão,Pagamento NF,Comercial,2226.74
+L00361,DOC100361,2026-11-03,Saída,Papelaria Central,Pagamento NF,Comercial,7564.49
+L00378,DOC100378,2026-11-03,Saída,Limpe Bem Facilities,Compra de insumos,TI,6440.93
+L00030,DOC100030,2026-11-04,Saída,Contábil Associados,Utilidades,Financeiro,1778.46
+L00046,DOC100046,2026-11-04,Saída,Papelaria Central,Serviço prestado,Operações,8391.26
+L00092,DOC100092,2026-11-04,Saída,Aço Brasil Ind.,Compra de insumos,RH,8685.31
+L00106,DOC100106,2026-11-04,Saída,Limpe Bem Facilities,Serviço prestado,Operações,2322.52
+L00113,DOC100113,2026-11-04,Entrada,Eco Energia,Recebimento NF,RH,8945.75
+L00126,DOC100126,2026-11-04,Saída,Gráfica Impressão,Serviço prestado,Operações,2943.84
+L00154,DOC100154,2026-11-04,Saída,CloudNet Serviços,Utilidades,Operações,7691.75
+L00172,DOC100172,2026-11-04,Entrada,Girassol Agro,Venda a prazo,Financeiro,1773.09
+L00184,DOC100184,2026-11-04,Saída,Gráfica Impressão,Pagamento NF,RH,7154.42
+L00190,DOC100190,2026-11-04,Entrada,Eco Energia,Contrato mensal,RH,2867.04
+L00206,DOC100206,2026-11-04,Saída,Energia Sul,Pagamento NF,Operações,3975.47
+L00208,DOC100208,2026-11-04,Entrada,Cobalto Logística,Recebimento NF,RH,4633.51
+L00266,DOC100266,2026-11-04,Saída,TransRápido Fretes,Serviço prestado,Operações,4618.1
+L00290,DOC100290,2026-11-04,Saída,Limpe Bem Facilities,Pagamento NF,Financeiro,1227.68
+L00328,DOC100328,2026-11-04,Saída,Energia Sul,Pagamento NF,Comercial,8261.82
+L00336,DOC100336,2026-11-04,Entrada,Cobalto Logística,Contrato mensal,Operações,7753.76
+L00365,DOC100365,2026-11-04,Entrada,Girassol Agro,Recebimento NF,RH,1034.59
+L00001,DOC100001,2026-11-05,Saída,Papelaria Central,Serviço prestado,Comercial,2264.44
+L00029,DOC100029,2026-11-05,Saída,Limpe Bem Facilities,Utilidades,RH,1990.99
+L00073,DOC100073,2026-11-05,Saída,Gráfica Impressão,Utilidades,Comercial,3644.9
+L00175,DOC100175,2026-11-05,Saída,Papelaria Central,Serviço prestado,Operações,7736.98
+L00210,DOC100210,2026-11-05,Entrada,Eco Energia,Recebimento NF,Comercial,1627.61
+L00231,DOC100231,2026-11-05,Saída,TransRápido Fretes,Compra de insumos,TI,7227.23
+L00263,DOC100263,2026-11-05,Saída,Limpe Bem Facilities,Utilidades,Comercial,1865.59
+L00343,DOC100343,2026-11-05,Saída,Energia Sul,Compra de insumos,RH,2771.74
+L00347,DOC100347,2026-11-05,Saída,CloudNet Serviços,Serviço prestado,Financeiro,7729.27
+L00004,DOC100004,2026-11-06,Entrada,Eco Energia,Recebimento NF,Financeiro,6848.56
+L00016,DOC100016,2026-11-06,Saída,Papelaria Central,Pagamento NF,Financeiro,1443.34
+L00024,DOC100024,2026-11-06,Saída,TransRápido Fretes,Utilidades,TI,8525.89
+L00045,DOC100045,2026-11-06,Saída,Aço Brasil Ind.,Compra de insumos,Financeiro,3376.18
+L00050,DOC100050,2026-11-06,Entrada,Cobalto Logística,Contrato mensal,Financeiro,8819.8
+L00091,DOC100091,2026-11-06,Saída,Contábil Associados,Serviço prestado,RH,6920.73
+L00116,DOC100116,2026-11-06,Saída,Limpe Bem Facilities,Pagamento NF,RH,1480.95
+L00124,DOC100124,2026-11-06,Saída,Limpe Bem Facilities,Pagamento NF,Financeiro,6886.93
+L00177,DOC100177,2026-11-06,Entrada,Delta Farma,Contrato mensal,TI,2968.04
+L00217,DOC100217,2026-11-06,Saída,Energia Sul,Pagamento NF,Comercial,4580.58
+L00297,DOC100297,2026-11-06,Saída,CloudNet Serviços,Pagamento NF,RH,5285.03
+L00318,DOC100318,2026-11-06,Entrada,Horizonte Tech,Contrato mensal,Comercial,2374.8
+L00391,DOC100391,2026-11-06,Entrada,Delta Farma,Contrato mensal,RH,8975.6
+L00032,DOC100032,2026-11-07,Saída,Energia Sul,Pagamento NF,RH,2298.01
+L00037,DOC100037,2026-11-07,Entrada,Horizonte Tech,Recebimento NF,Comercial,1773.89
+L00058,DOC100058,2026-11-07,Entrada,Delta Farma,Recebimento NF,Financeiro,291.09
+L00066,DOC100066,2026-11-07,Saída,Gráfica Impressão,Serviço prestado,Financeiro,5025.36
+L00081,DOC100081,2026-11-07,Saída,Energia Sul,Utilidades,Financeiro,3788.71
+L00093,DOC100093,2026-11-07,Saída,Gráfica Impressão,Utilidades,Comercial,8477.92
+L00129,DOC100129,2026-11-07,Saída,Papelaria Central,Utilidades,RH,3766.17
+L00130,DOC100130,2026-11-07,Saída,Contábil Associados,Utilidades,TI,6859.12
+L00170,DOC100170,2026-11-07,Saída,Limpe Bem Facilities,Pagamento NF,Financeiro,6237.3
+L00195,DOC100195,2026-11-07,Saída,Papelaria Central,Pagamento NF,Financeiro,6735.32
+L00291,DOC100291,2026-11-07,Saída,Energia Sul,Serviço prestado,RH,6814.29
+L00319,DOC100319,2026-11-07,Entrada,Eco Energia,Contrato mensal,Operações,6095.66
+L00372,DOC100372,2026-11-07,Saída,TransRápido Fretes,Serviço prestado,RH,219.67
+L00014,DOC100014,2026-11-08,Saída,Contábil Associados,Compra de insumos,RH,2442.73
+L00015,DOC100015,2026-11-08,Entrada,Girassol Agro,Contrato mensal,Operações,3642.65
+L00027,DOC100027,2026-11-08,Entrada,Fênix Têxtil,Recebimento NF,RH,5327.71
+L00053,DOC100053,2026-11-08,Entrada,Alfa Varejo S.A.,Venda a prazo,Comercial,1953.88
+L00054,DOC100054,2026-11-08,Saída,Gráfica Impressão,Compra de insumos,Operações,8337.81
+L00071,DOC100071,2026-11-08,Entrada,Delta Farma,Recebimento NF,Financeiro,297.87
+L00119,DOC100119,2026-11-08,Saída,CloudNet Serviços,Utilidades,Operações,1103.8
+L00173,DOC100173,2026-11-08,Saída,Papelaria Central,Pagamento NF,Operações,7098.21
+L00239,DOC100239,2026-11-08,Saída,Gráfica Impressão,Pagamento NF,TI,7003.46
+L00242,DOC100242,2026-11-08,Entrada,Girassol Agro,Recebimento NF,RH,5564.1
+L00258,DOC100258,2026-11-08,Entrada,Horizonte Tech,Recebimento NF,TI,1205.97
+L00298,DOC100298,2026-11-08,Saída,Gráfica Impressão,Compra de insumos,Comercial,7409.22
+L00303,DOC100303,2026-11-08,Saída,Limpe Bem Facilities,Utilidades,TI,1795.0
+L00313,DOC100313,2026-11-08,Entrada,Alfa Varejo S.A.,Recebimento NF,RH,5898.5
+L00321,DOC100321,2026-11-08,Entrada,Cobalto Logística,Venda a prazo,Comercial,2966.53
+L00325,DOC100325,2026-11-08,Entrada,Eco Energia,Venda a prazo,Operações,5562.46
+L00367,DOC100367,2026-11-08,Saída,Contábil Associados,Compra de insumos,TI,8912.88
+L00375,DOC100375,2026-11-08,Saída,Energia Sul,Pagamento NF,Comercial,951.36
+L00403,DOC100367,2026-11-08,Saída,Contábil Associados,Compra de insumos,TI,8912.88
+L00011,DOC100011,2026-11-09,Saída,CloudNet Serviços,Compra de insumos,RH,4203.36
+L00047,DOC100047,2026-11-09,Entrada,Brisa Alimentos,Contrato mensal,TI,5014.75
+L00060,DOC100060,2026-11-09,Saída,Energia Sul,Pagamento NF,Operações,1108.85
+L00078,DOC100078,2026-11-09,Saída,Limpe Bem Facilities,Utilidades,Financeiro,5670.6
+L00083,DOC100083,2026-11-09,Saída,Gráfica Impressão,Compra de insumos,Financeiro,4435.01
+L00086,DOC100086,2026-11-09,Saída,TransRápido Fretes,Utilidades,Financeiro,1701.02
+L00109,DOC100109,2026-11-09,Entrada,Alfa Varejo S.A.,Contrato mensal,Comercial,4844.48
+L00182,DOC100182,2026-11-09,Saída,Energia Sul,Compra de insumos,RH,665.89
+L00193,DOC100193,2026-11-09,Saída,Papelaria Central,Serviço prestado,TI,338.26
+L00348,DOC100348,2026-11-09,Saída,Gráfica Impressão,Compra de insumos,Operações,3544.7
+L00364,DOC100364,2026-11-09,Saída,Papelaria Central,Pagamento NF,RH,4802.41
+L00376,DOC100376,2026-11-09,Saída,Gráfica Impressão,Serviço prestado,Financeiro,344.26
+L00380,DOC100380,2026-11-09,Entrada,Eco Energia,Venda a prazo,Comercial,3290.46
+L00384,DOC100384,2026-11-09,Saída,TransRápido Fretes,Utilidades,TI,1591.96
+L00390,DOC100390,2026-11-09,Saída,Contábil Associados,Compra de insumos,Financeiro,2986.91
+L00094,DOC100094,2026-11-10,Saída,CloudNet Serviços,Pagamento NF,RH,6298.96
+L00104,DOC100104,2026-11-10,Entrada,Delta Farma,Venda a prazo,RH,6250.74
+L00108,DOC100108,2026-11-10,Saída,Limpe Bem Facilities,Pagamento NF,Operações,7507.05
+L00120,DOC100120,2026-11-10,Saída,Aço Brasil Ind.,Pagamento NF,RH,1560.03
+L00137,DOC100137,2026-11-10,Saída,Limpe Bem Facilities,Pagamento NF,RH,2602.92
+L00199,DOC100199,2026-11-10,Entrada,Brisa Alimentos,Venda a prazo,RH,3914.83
+L00201,DOC100201,2026-11-10,Entrada,Delta Farma,Recebimento NF,TI,6896.32
+L00229,DOC100229,2026-11-10,Saída,Contábil Associados,Compra de insumos,Financeiro,4843.38
+L00254,DOC100254,2026-11-10,Entrada,Brisa Alimentos,Recebimento NF,TI,3005.05
+L00286,DOC100286,2026-11-10,Saída,CloudNet Serviços,Serviço prestado,Financeiro,514.03
+L00322,DOC100322,2026-11-10,Entrada,Horizonte Tech,Venda a prazo,RH,8589.99
+L00342,DOC100342,2026-11-10,Saída,Papelaria Central,Compra de insumos,Operações,4574.75
+L00392,DOC100392,2026-11-10,Saída,Contábil Associados,Compra de insumos,Comercial,3991.02
+L00400,DOC100400,2026-11-10,Saída,Energia Sul,Pagamento NF,Financeiro,4386.32
+L00013,DOC100013,2026-11-11,Entrada,Delta Farma,Contrato mensal,Operações,7897.2
+L00042,DOC100042,2026-11-11,Entrada,Eco Energia,Recebimento NF,Operações,6053.96
+L00055,DOC100055,2026-11-11,Saída,Papelaria Central,Compra de insumos,Financeiro,6650.16
+L00068,DOC100068,2026-11-11,Entrada,Girassol Agro,Contrato mensal,Financeiro,5491.42
+L00196,DOC100196,2026-11-11,Saída,TransRápido Fretes,Serviço prestado,RH,2859.81
+L00205,DOC100205,2026-11-11,Saída,Limpe Bem Facilities,Pagamento NF,Operações,3692.89
+L00269,DOC100269,2026-11-11,Saída,Gráfica Impressão,Pagamento NF,Comercial,1197.91
+L00280,DOC100280,2026-11-11,Entrada,Cobalto Logística,Venda a prazo,TI,7764.45
+L00281,DOC100281,2026-11-11,Entrada,Fênix Têxtil,Contrato mensal,Operações,5089.93
+L00299,DOC100299,2026-11-11,Saída,Aço Brasil Ind.,Compra de insumos,Financeiro,248.92
+L00302,DOC100302,2026-11-11,Entrada,Cobalto Logística,Venda a prazo,RH,8216.15
+L00397,DOC100397,2026-11-11,Saída,Papelaria Central,Utilidades,Financeiro,8703.96
+L00022,DOC100022,2026-11-12,Saída,Contábil Associados,Pagamento NF,TI,1077.86
+L00082,DOC100082,2026-11-12,Saída,Papelaria Central,Utilidades,TI,4334.66
+L00171,DOC100171,2026-11-12,Saída,Energia Sul,Pagamento NF,RH,8829.88
+L00191,DOC100191,2026-11-12,Entrada,Horizonte Tech,Recebimento NF,RH,7637.69
+L00245,DOC100245,2026-11-12,Entrada,Alfa Varejo S.A.,Venda a prazo,Operações,7113.6
+L00246,DOC100246,2026-11-12,Saída,Aço Brasil Ind.,Serviço prestado,RH,1270.01
+L00252,DOC100252,2026-11-12,Entrada,Cobalto Logística,Venda a prazo,RH,6253.25
+L00255,DOC100255,2026-11-12,Saída,Gráfica Impressão,Compra de insumos,Financeiro,6232.7
+L00295,DOC100295,2026-11-12,Saída,Limpe Bem Facilities,Utilidades,TI,7356.48
+L00379,DOC100379,2026-11-12,Entrada,Cobalto Logística,Contrato mensal,Comercial,3555.43
+L00395,DOC100395,2026-11-12,Saída,Gráfica Impressão,Pagamento NF,RH,7133.23
+L00005,DOC100005,2026-11-13,Entrada,Delta Farma,Venda a prazo,Comercial,991.72
+L00036,DOC100036,2026-11-13,Saída,TransRápido Fretes,Utilidades,TI,99.23
+L00084,DOC100084,2026-11-13,Entrada,Fênix Têxtil,Contrato mensal,Operações,6137.95
+L00087,DOC100087,2026-11-13,Entrada,Fênix Têxtil,Venda a prazo,TI,6870.17
+L00127,DOC100127,2026-11-13,Saída,Contábil Associados,Serviço prestado,RH,5990.25
+L00144,DOC100144,2026-11-13,Saída,Limpe Bem Facilities,Serviço prestado,Comercial,5639.47
+L00163,DOC100163,2026-11-13,Saída,Gráfica Impressão,Serviço prestado,Comercial,885.5
+L00194,DOC100194,2026-11-13,Entrada,Cobalto Logística,Recebimento NF,Comercial,5131.58
+L00251,DOC100251,2026-11-13,Entrada,Brisa Alimentos,Venda a prazo,Financeiro,3977.61
+L00260,DOC100260,2026-11-13,Saída,Aço Brasil Ind.,Compra de insumos,TI,4802.78
+L00268,DOC100268,2026-11-13,Saída,TransRápido Fretes,Pagamento NF,Financeiro,666.47
+L00285,DOC100285,2026-11-13,Saída,Limpe Bem Facilities,Utilidades,RH,286.73
+L00288,DOC100288,2026-11-13,Entrada,Eco Energia,Contrato mensal,TI,3342.74
+L00335,DOC100335,2026-11-13,Saída,Gráfica Impressão,Serviço prestado,Financeiro,8936.28
+L00341,DOC100341,2026-11-13,Entrada,Alfa Varejo S.A.,Recebimento NF,Financeiro,6685.63
+L00346,DOC100346,2026-11-13,Entrada,Girassol Agro,Venda a prazo,Operações,1411.02
+L00366,DOC100366,2026-11-13,Entrada,Eco Energia,Venda a prazo,Comercial,2464.54
+L00368,DOC100368,2026-11-13,Saída,Aço Brasil Ind.,Pagamento NF,Financeiro,914.02
+L00389,DOC100389,2026-11-13,Entrada,Delta Farma,Venda a prazo,TI,2882.51
+L00052,DOC100052,2026-11-14,Entrada,Fênix Têxtil,Contrato mensal,Operações,5008.52
+L00061,DOC100061,2026-11-14,Saída,Limpe Bem Facilities,Pagamento NF,TI,1046.95
+L00097,DOC100097,2026-11-14,Saída,Energia Sul,Utilidades,Operações,6389.19
+L00125,DOC100125,2026-11-14,Saída,Limpe Bem Facilities,Compra de insumos,Financeiro,8972.75
+L00140,DOC100140,2026-11-14,Entrada,Girassol Agro,Recebimento NF,Comercial,7715.64
+L00143,DOC100143,2026-11-14,Saída,Contábil Associados,Pagamento NF,Operações,6524.2
+L00149,DOC100149,2026-11-14,Entrada,Girassol Agro,Recebimento NF,RH,2258.24
+L00153,DOC100153,2026-11-14,Entrada,Fênix Têxtil,Contrato mensal,TI,2748.46
+L00185,DOC100185,2026-11-14,Saída,Gráfica Impressão,Utilidades,TI,8001.77
+L00192,DOC100192,2026-11-14,Entrada,Eco Energia,Contrato mensal,RH,2097.34
+L00334,DOC100334,2026-11-14,Saída,Aço Brasil Ind.,Utilidades,Operações,363.08
+L00385,DOC100385,2026-11-14,Saída,Aço Brasil Ind.,Compra de insumos,TI,3957.31
+L00388,DOC100388,2026-11-14,Saída,Gráfica Impressão,Serviço prestado,RH,4006.79
+L00402,DOC100052,2026-11-14,Entrada,Fênix Têxtil,Contrato mensal,Operações,5008.52
+L00026,DOC100026,2026-11-15,Entrada,Fênix Têxtil,Venda a prazo,Comercial,8104.56
+L00099,DOC100099,2026-11-15,Entrada,Delta Farma,Recebimento NF,Operações,2568.04
+L00114,DOC100114,2026-11-15,Saída,CloudNet Serviços,Utilidades,TI,4098.59
+L00168,DOC100168,2026-11-15,Entrada,Delta Farma,Contrato mensal,TI,1290.12
+L00240,DOC100240,2026-11-15,Entrada,Girassol Agro,Contrato mensal,Comercial,7161.58
+L00259,DOC100259,2026-11-15,Entrada,Alfa Varejo S.A.,Contrato mensal,TI,1448.67
+L00331,DOC100331,2026-11-15,Saída,Contábil Associados,Compra de insumos,RH,4658.17
+L00399,DOC100399,2026-11-15,Saída,CloudNet Serviços,Utilidades,RH,3417.15
+L00035,DOC100035,2026-11-16,Saída,CloudNet Serviços,Compra de insumos,Operações,3705.21
+L00077,DOC100077,2026-11-16,Saída,Contábil Associados,Compra de insumos,Financeiro,6713.41
+L00103,DOC100103,2026-11-16,Saída,CloudNet Serviços,Utilidades,Financeiro,5841.45
+L00107,DOC100107,2026-11-16,Entrada,Cobalto Logística,Recebimento NF,TI,2010.15
+L00117,DOC100117,2026-11-16,Entrada,Girassol Agro,Venda a prazo,TI,6229.19
+L00131,DOC100131,2026-11-16,Entrada,Eco Energia,Venda a prazo,Comercial,7937.15
+L00134,DOC100134,2026-11-16,Saída,Limpe Bem Facilities,Serviço prestado,Financeiro,3786.17
+L00138,DOC100138,2026-11-16,Saída,Contábil Associados,Compra de insumos,TI,4063.2
+L00165,DOC100165,2026-11-16,Entrada,Fênix Têxtil,Recebimento NF,Comercial,6099.54
+L00224,DOC100224,2026-11-16,Entrada,Delta Farma,Venda a prazo,Operações,8533.2
+L00247,DOC100247,2026-11-16,Saída,TransRápido Fretes,Utilidades,Operações,8828.91
+L00261,DOC100261,2026-11-16,Entrada,Brisa Alimentos,Recebimento NF,RH,6642.22
+L00279,DOC100279,2026-11-16,Saída,Papelaria Central,Compra de insumos,Financeiro,4001.28
+L00284,DOC100284,2026-11-16,Saída,Energia Sul,Compra de insumos,RH,6887.04
+L00359,DOC100359,2026-11-16,Saída,Energia Sul,Serviço prestado,Financeiro,6889.18
+L00017,DOC100017,2026-11-17,Entrada,Girassol Agro,Contrato mensal,TI,8965.4
+L00020,DOC100020,2026-11-17,Saída,Aço Brasil Ind.,Serviço prestado,RH,7587.69
+L00044,DOC100044,2026-11-17,Saída,Aço Brasil Ind.,Pagamento NF,TI,4875.7
+L00059,DOC100059,2026-11-17,Entrada,Brisa Alimentos,Venda a prazo,Financeiro,3212.22
+L00065,DOC100065,2026-11-17,Entrada,Brisa Alimentos,Contrato mensal,TI,8108.42
+L00183,DOC100183,2026-11-17,Saída,Energia Sul,Utilidades,TI,8952.08
+L00216,DOC100216,2026-11-17,Saída,CloudNet Serviços,Serviço prestado,Operações,5476.65
+L00232,DOC100232,2026-11-17,Saída,Energia Sul,Pagamento NF,Comercial,6425.7
+L00233,DOC100233,2026-11-17,Entrada,Cobalto Logística,Venda a prazo,Operações,4087.93
+L00274,DOC100274,2026-11-17,Entrada,Eco Energia,Contrato mensal,Operações,4838.62
+L00381,DOC100381,2026-11-17,Entrada,Girassol Agro,Venda a prazo,Financeiro,5048.31
+L00398,DOC100398,2026-11-17,Entrada,Eco Energia,Recebimento NF,RH,4635.23
+L00404,DOC100183,2026-11-17,Saída,Energia Sul,Utilidades,TI,8952.08
+L00006,DOC100006,2026-11-18,Saída,Limpe Bem Facilities,Pagamento NF,Comercial,6589.21
+L00018,DOC100018,2026-11-18,Saída,Papelaria Central,Pagamento NF,TI,6160.86
+L00034,DOC100034,2026-11-18,Saída,Aço Brasil Ind.,Pagamento NF,Comercial,5897.13
+L00088,DOC100088,2026-11-18,Entrada,Brisa Alimentos,Venda a prazo,Comercial,252.9
+L00105,DOC100105,2026-11-18,Saída,Energia Sul,Utilidades,TI,8969.95
+L00160,DOC100160,2026-11-18,Saída,TransRápido Fretes,Compra de insumos,TI,1258.87
+L00202,DOC100202,2026-11-18,Entrada,Girassol Agro,Recebimento NF,Operações,1232.34
+L00354,DOC100354,2026-11-18,Saída,Energia Sul,Serviço prestado,TI,3475.5
+L00360,DOC100360,2026-11-18,Entrada,Fênix Têxtil,Recebimento NF,Financeiro,1328.43
+L00038,DOC100038,2026-11-19,Saída,Papelaria Central,Serviço prestado,Financeiro,589.91
+L00041,DOC100041,2026-11-19,Saída,Papelaria Central,Pagamento NF,RH,3819.49
+L00062,DOC100062,2026-11-19,Saída,Gráfica Impressão,Pagamento NF,Operações,3515.94
+L00112,DOC100112,2026-11-19,Entrada,Brisa Alimentos,Venda a prazo,Comercial,4466.38
+L00188,DOC100188,2026-11-19,Entrada,Fênix Têxtil,Recebimento NF,RH,5042.83
+L00204,DOC100204,2026-11-19,Entrada,Brisa Alimentos,Venda a prazo,Financeiro,5215.77
+L00241,DOC100241,2026-11-19,Saída,Contábil Associados,Pagamento NF,Operações,5717.04
+L00267,DOC100267,2026-11-19,Entrada,Horizonte Tech,Recebimento NF,TI,3299.2
+L00344,DOC100344,2026-11-19,Saída,Limpe Bem Facilities,Pagamento NF,Operações,5045.93
+L00356,DOC100356,2026-11-19,Saída,Energia Sul,Serviço prestado,Operações,3772.26
+L00357,DOC100357,2026-11-19,Entrada,Eco Energia,Contrato mensal,Financeiro,8418.04
+L00373,DOC100373,2026-11-19,Saída,Gráfica Impressão,Pagamento NF,Operações,2749.55
+L00377,DOC100377,2026-11-19,Entrada,Girassol Agro,Venda a prazo,Financeiro,1736.78
+L00122,DOC100122,2026-11-20,Saída,Limpe Bem Facilities,Utilidades,Comercial,3984.81
+L00135,DOC100135,2026-11-20,Saída,TransRápido Fretes,Utilidades,RH,1780.24
+L00157,DOC100157,2026-11-20,Saída,Energia Sul,Compra de insumos,TI,5758.63
+L00179,DOC100179,2026-11-20,Saída,Aço Brasil Ind.,Utilidades,Comercial,4574.24
+L00197,DOC100197,2026-11-20,Entrada,Alfa Varejo S.A.,Recebimento NF,Comercial,1484.1
+L00198,DOC100198,2026-11-20,Entrada,Horizonte Tech,Contrato mensal,Financeiro,3862.21
+L00200,DOC100200,2026-11-20,Saída,Limpe Bem Facilities,Pagamento NF,Comercial,2047.02
+L00226,DOC100226,2026-11-20,Saída,Papelaria Central,Serviço prestado,Operações,7897.42
+L00293,DOC100293,2026-11-20,Saída,TransRápido Fretes,Compra de insumos,TI,3005.46
+L00300,DOC100300,2026-11-20,Saída,CloudNet Serviços,Utilidades,Financeiro,4556.23
+L00327,DOC100327,2026-11-20,Saída,CloudNet Serviços,Compra de insumos,Comercial,6148.65
+L00382,DOC100382,2026-11-20,Entrada,Fênix Têxtil,Contrato mensal,TI,910.13
+L00394,DOC100394,2026-11-20,Saída,Gráfica Impressão,Pagamento NF,Financeiro,4085.68
+L00009,DOC100009,2026-11-21,Saída,Aço Brasil Ind.,Utilidades,TI,2559.52
+L00031,DOC100031,2026-11-21,Saída,Contábil Associados,Pagamento NF,Comercial,6086.41
+L00072,DOC100072,2026-11-21,Saída,Aço Brasil Ind.,Utilidades,RH,3776.81
+L00133,DOC100133,2026-11-21,Entrada,Brisa Alimentos,Venda a prazo,Operações,8527.78
+L00151,DOC100151,2026-11-21,Saída,Contábil Associados,Compra de insumos,TI,2151.12
+L00158,DOC100158,2026-11-21,Saída,TransRápido Fretes,Pagamento NF,Comercial,8138.36
+L00166,DOC100166,2026-11-21,Saída,Energia Sul,Compra de insumos,Financeiro,5857.06
+L00169,DOC100169,2026-11-21,Saída,Gráfica Impressão,Compra de insumos,Comercial,7977.89
+L00219,DOC100219,2026-11-21,Saída,Energia Sul,Pagamento NF,TI,7119.9
+L00221,DOC100221,2026-11-21,Entrada,Cobalto Logística,Venda a prazo,Financeiro,2847.27
+L00222,DOC100222,2026-11-21,Saída,Aço Brasil Ind.,Serviço prestado,TI,5065.58
+L00273,DOC100273,2026-11-21,Saída,Limpe Bem Facilities,Pagamento NF,RH,2315.4
+L00276,DOC100276,2026-11-21,Saída,Papelaria Central,Pagamento NF,RH,804.51
+L00277,DOC100277,2026-11-21,Saída,Gráfica Impressão,Pagamento NF,RH,4522.5
+L00307,DOC100307,2026-11-21,Entrada,Brisa Alimentos,Venda a prazo,TI,8322.17
+L00316,DOC100316,2026-11-21,Entrada,Brisa Alimentos,Venda a prazo,RH,2618.29
+L00345,DOC100345,2026-11-21,Saída,Contábil Associados,Pagamento NF,Financeiro,8752.83
+L00064,DOC100064,2026-11-22,Saída,CloudNet Serviços,Serviço prestado,TI,3927.17
+L00085,DOC100085,2026-11-22,Saída,Papelaria Central,Utilidades,Comercial,5359.68
+L00090,DOC100090,2026-11-22,Saída,TransRápido Fretes,Compra de insumos,Comercial,1205.89
+L00095,DOC100095,2026-11-22,Saída,Papelaria Central,Serviço prestado,TI,4832.09
+L00123,DOC100123,2026-11-22,Saída,Limpe Bem Facilities,Pagamento NF,RH,894.64
+L00152,DOC100152,2026-11-22,Entrada,Alfa Varejo S.A.,Venda a prazo,RH,8118.79
+L00164,DOC100164,2026-11-22,Saída,Contábil Associados,Serviço prestado,TI,6081.63
+L00186,DOC100186,2026-11-22,Entrada,Brisa Alimentos,Venda a prazo,TI,3886.73
+L00189,DOC100189,2026-11-22,Entrada,Brisa Alimentos,Venda a prazo,Financeiro,3234.09
+L00301,DOC100301,2026-11-22,Saída,TransRápido Fretes,Compra de insumos,Financeiro,5083.11
+L00305,DOC100305,2026-11-22,Saída,Limpe Bem Facilities,Serviço prestado,RH,1167.12
+L00393,DOC100393,2026-11-22,Saída,TransRápido Fretes,Serviço prestado,Operações,2238.83
+L00396,DOC100396,2026-11-22,Saída,Aço Brasil Ind.,Pagamento NF,TI,6939.07
+L00003,DOC100003,2026-11-23,Saída,Papelaria Central,Compra de insumos,RH,6466.89
+L00056,DOC100056,2026-11-23,Saída,CloudNet Serviços,Serviço prestado,Comercial,1500.04
+L00074,DOC100074,2026-11-23,Saída,CloudNet Serviços,Compra de insumos,RH,7252.66
+L00080,DOC100080,2026-11-23,Entrada,Delta Farma,Venda a prazo,Operações,6270.03
+L00121,DOC100121,2026-11-23,Saída,Limpe Bem Facilities,Utilidades,TI,1189.23
+L00147,DOC100147,2026-11-23,Saída,Gráfica Impressão,Pagamento NF,Comercial,6862.5
+L00262,DOC100262,2026-11-23,Saída,Aço Brasil Ind.,Serviço prestado,Financeiro,6992.68
+L00292,DOC100292,2026-11-23,Saída,Papelaria Central,Pagamento NF,TI,427.11
+L00304,DOC100304,2026-11-23,Entrada,Eco Energia,Venda a prazo,Financeiro,6367.72
+L00308,DOC100308,2026-11-23,Saída,CloudNet Serviços,Serviço prestado,TI,8402.57
+L00310,DOC100310,2026-11-23,Saída,Papelaria Central,Pagamento NF,Financeiro,3766.65
+L00333,DOC100333,2026-11-23,Entrada,Brisa Alimentos,Recebimento NF,Comercial,3859.38
+L00353,DOC100353,2026-11-23,Saída,Contábil Associados,Compra de insumos,Operações,6284.99
+L00076,DOC100076,2026-11-24,Saída,Energia Sul,Utilidades,RH,5544.86
+L00102,DOC100102,2026-11-24,Saída,Papelaria Central,Compra de insumos,Financeiro,843.67
+L00115,DOC100115,2026-11-24,Saída,Limpe Bem Facilities,Pagamento NF,Comercial,5517.91
+L00203,DOC100203,2026-11-24,Saída,Energia Sul,Pagamento NF,Comercial,3621.87
+L00207,DOC100207,2026-11-24,Saída,Aço Brasil Ind.,Utilidades,TI,7845.08
+L00228,DOC100228,2026-11-24,Saída,Papelaria Central,Utilidades,Operações,3329.55
+L00257,DOC100257,2026-11-24,Saída,Gráfica Impressão,Serviço prestado,Operações,4656.73
+L00275,DOC100275,2026-11-24,Saída,TransRápido Fretes,Compra de insumos,RH,5955.9
+L00315,DOC100315,2026-11-24,Saída,Gráfica Impressão,Utilidades,TI,1741.9
+L00349,DOC100349,2026-11-24,Saída,Contábil Associados,Serviço prestado,Operações,904.78
+L00352,DOC100352,2026-11-24,Saída,Papelaria Central,Compra de insumos,Comercial,8439.47
+L00355,DOC100355,2026-11-24,Entrada,Horizonte Tech,Venda a prazo,Financeiro,959.59
+L00374,DOC100374,2026-11-24,Saída,Gráfica Impressão,Serviço prestado,Operações,3503.91
+L00383,DOC100383,2026-11-24,Entrada,Girassol Agro,Venda a prazo,RH,7030.19
+L00386,DOC100386,2026-11-24,Saída,Energia Sul,Serviço prestado,Financeiro,8502.46
+L00008,DOC100008,2026-11-25,Entrada,Brisa Alimentos,Recebimento NF,TI,5978.47
+L00025,DOC100025,2026-11-25,Saída,Gráfica Impressão,Compra de insumos,Operações,8365.91
+L00043,DOC100043,2026-11-25,Entrada,Eco Energia,Venda a prazo,Comercial,2900.3
+L00070,DOC100070,2026-11-25,Entrada,Fênix Têxtil,Recebimento NF,Operações,7380.34
+L00128,DOC100128,2026-11-25,Saída,Energia Sul,Serviço prestado,Financeiro,2963.6
+L00211,DOC100211,2026-11-25,Saída,Contábil Associados,Utilidades,RH,6809.66
+L00227,DOC100227,2026-11-25,Entrada,Cobalto Logística,Recebimento NF,RH,7495.6
+L00230,DOC100230,2026-11-25,Entrada,Horizonte Tech,Venda a prazo,Financeiro,6943.39
+L00237,DOC100237,2026-11-25,Entrada,Horizonte Tech,Contrato mensal,Financeiro,7493.51
+L00250,DOC100250,2026-11-25,Entrada,Delta Farma,Venda a prazo,Comercial,3264.21
+L00270,DOC100270,2026-11-25,Saída,Energia Sul,Compra de insumos,RH,7911.4
+L00312,DOC100312,2026-11-25,Saída,Contábil Associados,Utilidades,TI,5882.81
+L00350,DOC100350,2026-11-25,Entrada,Alfa Varejo S.A.,Recebimento NF,RH,1758.42
+L00012,DOC100012,2026-11-26,Saída,Papelaria Central,Compra de insumos,TI,7410.48
+L00063,DOC100063,2026-11-26,Entrada,Girassol Agro,Recebimento NF,RH,4717.69
+L00069,DOC100069,2026-11-26,Saída,CloudNet Serviços,Utilidades,Operações,7160.12
+L00075,DOC100075,2026-11-26,Entrada,Delta Farma,Recebimento NF,Financeiro,4151.64
+L00141,DOC100141,2026-11-26,Saída,Gráfica Impressão,Utilidades,Operações,8896.65
+L00148,DOC100148,2026-11-26,Entrada,Eco Energia,Recebimento NF,Comercial,490.24
+L00215,DOC100215,2026-11-26,Saída,Gráfica Impressão,Utilidades,Comercial,5256.54
+L00225,DOC100225,2026-11-26,Saída,TransRápido Fretes,Pagamento NF,Comercial,2718.47
+L00236,DOC100236,2026-11-26,Entrada,Brisa Alimentos,Contrato mensal,Operações,5877.65
+L00256,DOC100256,2026-11-26,Saída,Energia Sul,Utilidades,Comercial,2529.03
+L00278,DOC100278,2026-11-26,Saída,Limpe Bem Facilities,Utilidades,Financeiro,2264.31
+L00306,DOC100306,2026-11-26,Saída,Gráfica Impressão,Serviço prestado,Operações,8595.11
+L00317,DOC100317,2026-11-26,Saída,TransRápido Fretes,Utilidades,Comercial,2513.71
+L00023,DOC100023,2026-11-27,Entrada,Brisa Alimentos,Recebimento NF,Comercial,6608.62
+L00049,DOC100049,2026-11-27,Saída,Papelaria Central,Pagamento NF,TI,5737.82
+L00067,DOC100067,2026-11-27,Saída,TransRápido Fretes,Serviço prestado,Comercial,3702.19
+L00096,DOC100096,2026-11-27,Saída,Energia Sul,Pagamento NF,Financeiro,7658.21
+L00098,DOC100098,2026-11-27,Saída,Limpe Bem Facilities,Utilidades,RH,4226.67
+L00155,DOC100155,2026-11-27,Saída,Limpe Bem Facilities,Serviço prestado,Financeiro,275.7
+L00156,DOC100156,2026-11-27,Entrada,Alfa Varejo S.A.,Contrato mensal,TI,6726.94
+L00161,DOC100161,2026-11-27,Saída,Limpe Bem Facilities,Compra de insumos,Financeiro,2372.17
+L00209,DOC100209,2026-11-27,Entrada,Fênix Têxtil,Venda a prazo,Operações,6568.22
+L00238,DOC100238,2026-11-27,Saída,Aço Brasil Ind.,Pagamento NF,Operações,2362.84
+L00249,DOC100249,2026-11-27,Entrada,Eco Energia,Contrato mensal,RH,3632.16
+L00253,DOC100253,2026-11-27,Saída,Gráfica Impressão,Pagamento NF,Operações,3921.02
+L00294,DOC100294,2026-11-27,Entrada,Eco Energia,Contrato mensal,RH,3080.45
+L00314,DOC100314,2026-11-27,Saída,Papelaria Central,Compra de insumos,Operações,3807.53
+L00332,DOC100332,2026-11-27,Saída,Limpe Bem Facilities,Pagamento NF,Comercial,3611.86
+L00337,DOC100337,2026-11-27,Entrada,Cobalto Logística,Contrato mensal,Comercial,8810.22
+L00338,DOC100338,2026-11-27,Saída,Contábil Associados,Utilidades,Operações,4824.85
+L00358,DOC100358,2026-11-27,Entrada,Fênix Têxtil,Recebimento NF,Operações,3468.17
+L00007,DOC100007,2026-11-28,Entrada,Eco Energia,Contrato mensal,TI,5597.2
+L00033,DOC100033,2026-11-28,Entrada,Cobalto Logística,Venda a prazo,Comercial,4206.64
+L00048,DOC100048,2026-11-28,Entrada,Fênix Têxtil,Recebimento NF,TI,6212.47
+L00100,DOC100100,2026-11-28,Saída,Gráfica Impressão,Serviço prestado,TI,336.0
+L00136,DOC100136,2026-11-28,Saída,Aço Brasil Ind.,Serviço prestado,Financeiro,6972.26
+L00139,DOC100139,2026-11-28,Saída,Gráfica Impressão,Utilidades,Operações,8401.04
+L00142,DOC100142,2026-11-28,Saída,TransRápido Fretes,Serviço prestado,Financeiro,7837.73
+L00150,DOC100150,2026-11-28,Saída,TransRápido Fretes,Compra de insumos,Financeiro,784.4
+L00174,DOC100174,2026-11-28,Entrada,Delta Farma,Contrato mensal,Operações,2006.29
+L00220,DOC100220,2026-11-28,Entrada,Girassol Agro,Venda a prazo,RH,2327.8
+L00264,DOC100264,2026-11-28,Entrada,Horizonte Tech,Recebimento NF,TI,7309.78
+L00271,DOC100271,2026-11-28,Saída,TransRápido Fretes,Utilidades,Comercial,4565.54
+L00287,DOC100287,2026-11-28,Saída,Contábil Associados,Serviço prestado,Comercial,4867.28
+L00329,DOC100329,2026-11-28,Saída,CloudNet Serviços,Compra de insumos,RH,1547.67
+L00369,DOC100369,2026-11-28,Saída,Papelaria Central,Compra de insumos,Financeiro,817.56
+L00040,DOC100040,2026-11-29,Saída,CloudNet Serviços,Utilidades,RH,1149.39
+L00051,DOC100051,2026-11-29,Saída,Papelaria Central,Pagamento NF,Operações,751.18
+L00079,DOC100079,2026-11-29,Saída,CloudNet Serviços,Serviço prestado,RH,3075.76
+L00101,DOC100101,2026-11-29,Saída,Energia Sul,Serviço prestado,RH,3115.82
+L00145,DOC100145,2026-11-29,Saída,Gráfica Impressão,Serviço prestado,Financeiro,5671.05
+L00265,DOC100265,2026-11-29,Entrada,Brisa Alimentos,Contrato mensal,TI,4916.17
+L00283,DOC100283,2026-11-29,Saída,Gráfica Impressão,Compra de insumos,Operações,8667.16
+L00296,DOC100296,2026-11-29,Entrada,Girassol Agro,Contrato mensal,Comercial,2824.49
+L00309,DOC100309,2026-11-29,Entrada,Delta Farma,Recebimento NF,RH,532.83
+L00324,DOC100324,2026-11-29,Entrada,Girassol Agro,Contrato mensal,TI,4562.48
+L00339,DOC100339,2026-11-29,Saída,TransRápido Fretes,Serviço prestado,Comercial,1761.25
+L00370,DOC100370,2026-11-29,Saída,Aço Brasil Ind.,Pagamento NF,RH,2129.52
+L00371,DOC100371,2026-11-29,Entrada,Brisa Alimentos,Contrato mensal,RH,8336.22
+L00010,DOC100010,2026-11-30,Entrada,Delta Farma,Contrato mensal,Comercial,2461.44
+L00021,DOC100021,2026-11-30,Entrada,Cobalto Logística,Contrato mensal,RH,8585.22
+L00057,DOC100057,2026-11-30,Saída,Contábil Associados,Compra de insumos,Financeiro,1860.19
+L00146,DOC100146,2026-11-30,Entrada,Brisa Alimentos,Recebimento NF,TI,5709.96
+L00181,DOC100181,2026-11-30,Saída,Gráfica Impressão,Pagamento NF,Financeiro,4453.2
+L00218,DOC100218,2026-11-30,Saída,Contábil Associados,Compra de insumos,TI,3325.97
+L00234,DOC100234,2026-11-30,Entrada,Delta Farma,Venda a prazo,Comercial,7970.9
+L00272,DOC100272,2026-11-30,Saída,Limpe Bem Facilities,Compra de insumos,Operações,1524.75
+L00311,DOC100311,2026-11-30,Saída,TransRápido Fretes,Pagamento NF,Operações,8683.51
+L00326,DOC100326,2026-11-30,Entrada,Fênix Têxtil,Venda a prazo,Financeiro,6341.31
+L00351,DOC100351,2026-11-30,Saída,CloudNet Serviços,Utilidades,TI,1943.29
+L00401,DOC100272,2026-11-30,Saída,Limpe Bem Facilities,Compra de insumos,Operações,1524.75
