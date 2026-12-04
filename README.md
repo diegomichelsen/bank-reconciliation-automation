@@ -46,7 +46,7 @@ Divergências com justificativa em `ajustes.csv` (aprovadas pela tesouraria) apa
 ## Rodando na sua máquina
 Pré-requisito: Python 3.10+.
 ```bash
-git clone https://github.com/SEU-USUARIO/conciliacao-financeira.git
+git clone https://github.com/diegomichelsen/conciliacao-financeira.git
 cd conciliacao-financeira
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
