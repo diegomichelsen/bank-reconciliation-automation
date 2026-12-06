@@ -1,10 +1,10 @@
 {
  "meta": {
-  "gerado_em": "2026-12-05T19:00:06+00:00",
+  "gerado_em": "2026-12-06T18:57:42+00:00",
   "versao": "1.0.0",
   "ambiente": "demo (dados fictícios)",
   "python": "3.12.16",
-  "duracao_s": 0.197,
+  "duracao_s": 0.111,
   "tolerancia_valor": 0.01,
   "tolerancia_dias": 3
  },
@@ -48,15 +48,15 @@
  "etapas": [
   {
    "id": "leitura",
-   "ms": 10.7
+   "ms": 7.2
   },
   {
    "id": "conciliacao",
-   "ms": 16.0
+   "ms": 9.0
   },
   {
    "id": "entrega",
-   "ms": 170.1
+   "ms": 94.5
   }
  ],
  "divergencias": [
@@ -450,64 +450,64 @@
    "msg": "job conciliacao.py iniciado (v1.0.0)"
   },
   {
-   "t": 0.005,
+   "t": 0.004,
    "etapa": "leitura",
    "nivel": "info",
    "msg": "erp: 404 registros carregados (erp.csv)"
   },
   {
-   "t": 0.009,
+   "t": 0.006,
    "etapa": "leitura",
    "nivel": "info",
    "msg": "extrato: 399 registros carregados (extrato.csv)"
   },
   {
-   "t": 0.01,
+   "t": 0.007,
    "etapa": "leitura",
    "nivel": "info",
    "msg": "ajustes: 6 registros carregados (ajustes.csv)"
   },
   {
-   "t": 0.027,
+   "t": 0.016,
    "etapa": "conciliacao",
    "nivel": "info",
    "msg": "passo 1 (documento): 351 conciliados"
   },
   {
-   "t": 0.027,
+   "t": 0.016,
    "etapa": "conciliacao",
    "nivel": "info",
    "msg": "passo 2 (valor + data): 32 conciliados por aproximação"
   },
   {
-   "t": 0.027,
+   "t": 0.016,
    "etapa": "conciliacao",
    "nivel": "aviso",
    "msg": "26 divergências, 3 já justificadas pela tesouraria"
   },
   {
-   "t": 0.195,
+   "t": 0.109,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "conciliacao.xlsx gerado (26 KB)"
   },
   {
-   "t": 0.197,
+   "t": 0.111,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "e-mail: simulado (sem SMTP_HOST) · veja output/email_preview.html"
   },
   {
-   "t": 0.197,
+   "t": 0.111,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "slack: simulado (sem SLACK_WEBHOOK_URL)"
   },
   {
-   "t": 0.197,
+   "t": 0.111,
    "etapa": "entrega",
    "nivel": "info",
-   "msg": "job finalizado em 0.197 s"
+   "msg": "job finalizado em 0.111 s"
   }
  ]
 }
