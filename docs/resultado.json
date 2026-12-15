@@ -1,10 +1,10 @@
 {
  "meta": {
-  "gerado_em": "2026-12-14T02:15:41+00:00",
+  "gerado_em": "2026-12-15T08:07:17+00:00",
   "versao": "1.0.0",
   "ambiente": "demo (dados fictícios)",
   "python": "3.12.16",
-  "duracao_s": 0.146,
+  "duracao_s": 0.144,
   "tolerancia_valor": 0.01,
   "tolerancia_dias": 3
  },
@@ -48,7 +48,7 @@
  "etapas": [
   {
    "id": "leitura",
-   "ms": 8.3
+   "ms": 7.7
   },
   {
    "id": "conciliacao",
@@ -56,7 +56,7 @@
   },
   {
    "id": "entrega",
-   "ms": 125.7
+   "ms": 124.2
   }
  ],
  "divergencias": [
@@ -456,13 +456,13 @@
    "msg": "erp: 404 registros carregados (erp.csv)"
   },
   {
-   "t": 0.007,
+   "t": 0.006,
    "etapa": "leitura",
    "nivel": "info",
    "msg": "extrato: 399 registros carregados (extrato.csv)"
   },
   {
-   "t": 0.008,
+   "t": 0.007,
    "etapa": "leitura",
    "nivel": "info",
    "msg": "ajustes: 6 registros carregados (ajustes.csv)"
@@ -486,28 +486,28 @@
    "msg": "26 divergências, 3 já justificadas pela tesouraria"
   },
   {
-   "t": 0.144,
+   "t": 0.142,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "conciliacao.xlsx gerado (26 KB)"
   },
   {
-   "t": 0.146,
+   "t": 0.144,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "e-mail: simulado (sem SMTP_HOST) · veja output/email_preview.html"
   },
   {
-   "t": 0.146,
+   "t": 0.144,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "slack: simulado (sem SLACK_WEBHOOK_URL)"
   },
   {
-   "t": 0.146,
+   "t": 0.144,
    "etapa": "entrega",
    "nivel": "info",
-   "msg": "job finalizado em 0.146 s"
+   "msg": "job finalizado em 0.144 s"
   }
  ]
 }
