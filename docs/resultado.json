@@ -1,10 +1,10 @@
 {
  "meta": {
-  "gerado_em": "2026-12-29T18:25:27+00:00",
+  "gerado_em": "2026-12-30T20:43:11+00:00",
   "versao": "1.0.0",
   "ambiente": "demo (dados fictícios)",
   "python": "3.12.16",
-  "duracao_s": 0.11,
+  "duracao_s": 0.122,
   "tolerancia_valor": 0.01,
   "tolerancia_dias": 3
  },
@@ -48,15 +48,15 @@
  "etapas": [
   {
    "id": "leitura",
-   "ms": 7.4
+   "ms": 7.5
   },
   {
    "id": "conciliacao",
-   "ms": 9.1
+   "ms": 9.9
   },
   {
    "id": "entrega",
-   "ms": 93.5
+   "ms": 104.4
   }
  ],
  "divergencias": [
@@ -486,28 +486,28 @@
    "msg": "26 divergências, 3 já justificadas pela tesouraria"
   },
   {
-   "t": 0.108,
+   "t": 0.12,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "conciliacao.xlsx gerado (26 KB)"
   },
   {
-   "t": 0.11,
+   "t": 0.122,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "e-mail: simulado (sem SMTP_HOST) · veja output/email_preview.html"
   },
   {
-   "t": 0.11,
+   "t": 0.122,
    "etapa": "entrega",
    "nivel": "info",
    "msg": "slack: simulado (sem SLACK_WEBHOOK_URL)"
   },
   {
-   "t": 0.11,
+   "t": 0.122,
    "etapa": "entrega",
    "nivel": "info",
-   "msg": "job finalizado em 0.11 s"
+   "msg": "job finalizado em 0.122 s"
   }
  ]
 }
