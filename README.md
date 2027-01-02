@@ -1,29 +1,34 @@
-# Bank Reconciliation Automation
+# 🏦 Bank Reconciliation Automation
 
 **Conciliação diária entre ERP e extrato bancário, com divergências classificadas por severidade e valor em risco.**
 
-[![Conciliação diária](https://github.com/diegomichelsen/bank-reconciliation-automation/actions/workflows/conciliacao-diaria.yml/badge.svg?branch=main)](https://github.com/diegomichelsen/bank-reconciliation-automation/actions/workflows/conciliacao-diaria.yml)
-![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-[![Licença MIT](https://img.shields.io/badge/licença-MIT-blue)](LICENSE)
+[![Conciliação diária](https://github.com/diegomichelsen/bank-reconciliation-automation/actions/workflows/conciliacao-diaria.yml/badge.svg)](https://github.com/diegomichelsen/bank-reconciliation-automation/actions)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Testes](https://img.shields.io/badge/testes-7%20passando-2ea44f)
+![Licença](https://img.shields.io/badge/licença-MIT-blue)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346)
+![Slack](https://img.shields.io/badge/Slack-4A154B)
 
-**[Demo ao vivo](https://diegomichelsen.github.io/bank-reconciliation-automation/)** · [Arquitetura](docs/arquitetura.md) · [Regras e resultados](docs/regras.md) · [Operação](docs/operacao.md)
+👉 **[Demo ao vivo](https://diegomichelsen.github.io/bank-reconciliation-automation/)** · [Arquitetura](docs/arquitetura.md) · [Regras e resultados](docs/regras.md) · [Operação](docs/operacao.md)
 
 ![Demonstração: Painel rodando a conciliação passo a passo](docs/demo.gif)
 
 > **EN** · Daily reconciliation of ERP entries against bank statements: two-pass matching, discrepancies ranked by severity, Excel report, alerts and a visual dashboard. All demo data is fictional.
 
-## Problema
+## 🔎 Problema
 
 A conferência entre o extrato bancário e o ERP costuma ser feita à mão, em planilhas. Consome horas por dia, depende de pessoas-chave e mostra as divergências tarde, perto do fechamento.
 
-## Solução
+## 💡 Solução
 
 - **Conciliação em dois passos:** primeiro pelo número do documento, depois por valor e data próxima.
 - **Divergências priorizadas:** tipo, severidade e valor em risco.
 - **Justificativas da tesouraria:** ajustes aprovados não contam como pendência.
 - **Entrega pronta:** Excel, e-mail, alerta no Slack e painel.
 
-## Resultados
+## 📊 Resultados
 
 Execução com dados fictícios:
 
@@ -36,7 +41,7 @@ Execução com dados fictícios:
 
 Tabela completa em [docs/regras.md](docs/regras.md).
 
-## Arquitetura
+## 🏗️ Arquitetura
 
 ```mermaid
 flowchart LR
@@ -51,7 +56,7 @@ flowchart LR
 
 Camadas, arquivos e decisões de qualidade em [docs/arquitetura.md](docs/arquitetura.md).
 
-## Como rodar
+## 🚀 Como rodar
 
 ```bash
 git clone https://github.com/diegomichelsen/bank-reconciliation-automation.git
@@ -64,7 +69,7 @@ python -m pytest            # testes
 
 O painel fica em `docs/index.html` e funciona offline. Configuração e publicação em [docs/operacao.md](docs/operacao.md).
 
-## Documentação
+## 📚 Documentação
 
 | Documento | Conteúdo |
 |---|---|
@@ -72,14 +77,14 @@ O painel fica em `docs/index.html` e funciona offline. Configuração e publica�
 | [Regras e resultados](docs/regras.md) | regras de negócio, critérios e resultados completos |
 | [Operação](docs/operacao.md) | instalação, configuração, publicação e caminho até a produção |
 
-## Roadmap
+## 🗺️ Roadmap
 - [ ] Leitura de OFX/CNAB e APIs bancárias
 - [ ] Múltiplas contas e moedas
 - [ ] Banco de dados para histórico e auditoria
 - [ ] Aprovação de justificativas pelo painel
 - [ ] Alertas por severidade (só o que for crítico)
 
-## Licença e autor
+## 👤 Licença e autor
 
 Distribuído sob a licença [MIT](LICENSE). Os dados de demonstração são fictícios.
 
