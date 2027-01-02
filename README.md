@@ -3,8 +3,9 @@
 **Conciliação diária entre ERP e extrato bancário, com divergências classificadas por severidade e valor em risco.**
 
 [![Conciliação diária](https://github.com/diegomichelsen/bank-reconciliation-automation/actions/workflows/conciliacao-diaria.yml/badge.svg)](https://github.com/diegomichelsen/bank-reconciliation-automation/actions)
+[![Testes](https://github.com/diegomichelsen/bank-reconciliation-automation/actions/workflows/testes.yml/badge.svg)](https://github.com/diegomichelsen/bank-reconciliation-automation/actions/workflows/testes.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Testes](https://img.shields.io/badge/testes-7%20passando-2ea44f)
+![Testes](https://img.shields.io/badge/testes-10%20passando-2ea44f)
 ![Licença](https://img.shields.io/badge/licença-MIT-blue)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
@@ -37,7 +38,7 @@ Execução com dados fictícios:
 | Registros processados | **809** |
 | Taxa de conciliação | **93,6%** (383 conciliados) |
 | Divergências pendentes | **23**, com R$ 50.573,96 em risco |
-| Testes automatizados | **7** |
+| Testes automatizados | **10** |
 
 Tabela completa em [docs/regras.md](docs/regras.md).
 

@@ -17,10 +17,11 @@ Nenhuma chave é necessária para rodar a demonstração e os testes.
 
 ## Antes de abrir o pull request
 
-Rode os testes:
+Rode as mesmas verificações do CI:
 
 ```bash
 python -m pytest
+python -m src.conciliacao
 ```
 
 - Crie uma branch a partir da `main`, por exemplo `feat/leitura-ofx` ou `fix/tolerancia-data`.
@@ -45,6 +46,11 @@ As dependências diretas ficam nos arquivos `.in`; os `.txt` guardam as versões
 uv pip compile --universal --python-version 3.10 --upgrade requirements.in -o requirements.txt
 uv pip compile --universal --python-version 3.10 --upgrade requirements-dev.in -o requirements-dev.txt
 ```
+
+## Publicar uma versão
+
+1. Em um pull request, atualize `VERSAO` em `src/conciliacao.py` e mova os itens de **Não lançado** para `## [X.Y.Z] - AAAA-MM-DD` no CHANGELOG.
+2. Faça o merge. O GitHub Actions cria a tag e a release `vX.Y.Z` com essas notas.
 
 ## Segurança e dados
 

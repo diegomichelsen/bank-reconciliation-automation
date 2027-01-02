@@ -35,9 +35,10 @@ export FONTE_AJUSTES="https://docs.google.com/.../pub?gid=456&output=csv"
 | `SLACK_WEBHOOK_URL` (*secret* no GitHub) | alerta real no Slack | simulado |
 
 ## Publicação
-1. **Settings → Pages**: Branch `main`, pasta `/docs`.
-2. **Settings → Actions → General → Workflow permissions**: *Read and write*.
-3. **Actions → Conciliação diária → Run workflow** para testar. Depois roda sozinho todo dia às 08:00 (Brasília), executa os testes, concilia e atualiza o painel.
+
+1. **Settings → Pages**: Source **GitHub Actions**.
+2. **Actions → Conciliação diária → Run workflow** (depois roda a cada merge na `main` e todo dia às 08:00 de Brasília).
+3. O resultado da rotina vai direto para o painel publicado. Os arquivos em `docs/` são o retrato usado offline.
 
 ## Do demo à produção
 Este projeto demonstra o processo ponta a ponta com dados fictícios. Para uso corporativo, os próximos passos naturais são:
