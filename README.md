@@ -62,7 +62,7 @@ Camadas, arquivos e decisões de qualidade em [docs/arquitetura.md](docs/arquite
 git clone https://github.com/diegomichelsen/bank-reconciliation-automation.git
 cd bank-reconciliation-automation
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt pytest
+pip install -r requirements-dev.txt
 python -m src.conciliacao   # conciliação e painel
 python -m pytest            # testes
 ```
@@ -76,6 +76,9 @@ O painel fica em `docs/index.html` e funciona offline. Configuração e publica�
 | [Arquitetura](docs/arquitetura.md) | camadas, estrutura do repositório, qualidade e confiabilidade |
 | [Regras e resultados](docs/regras.md) | regras de negócio, critérios e resultados completos |
 | [Operação](docs/operacao.md) | instalação, configuração, publicação e caminho até a produção |
+| [Contexto](docs/contexto.md) | o problema em detalhe e a visão geral (PT e EN) |
+| [Como contribuir](CONTRIBUTING.md) | ambiente, verificações e padrão de commits |
+| [Changelog](CHANGELOG.md) | histórico de mudanças |
 
 ## 🗺️ Roadmap
 - [ ] Leitura de OFX/CNAB e APIs bancárias

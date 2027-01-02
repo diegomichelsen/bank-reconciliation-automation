@@ -8,7 +8,7 @@ Pré-requisito: Python 3.10+.
 git clone https://github.com/diegomichelsen/bank-reconciliation-automation.git
 cd bank-reconciliation-automation
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
-pip install -r requirements.txt pytest
+pip install -r requirements-dev.txt
 
 python -m src.gerar_dados          # (opcional) regera os dados fictícios
 python -m src.conciliacao          # roda a automação
