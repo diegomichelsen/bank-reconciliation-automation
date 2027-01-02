@@ -4,7 +4,7 @@
 
 [![Conciliação diária](https://github.com/diegomichelsen/bank-reconciliation-automation/actions/workflows/conciliacao-diaria.yml/badge.svg)](https://github.com/diegomichelsen/bank-reconciliation-automation/actions)
 [![Testes](https://github.com/diegomichelsen/bank-reconciliation-automation/actions/workflows/testes.yml/badge.svg)](https://github.com/diegomichelsen/bank-reconciliation-automation/actions/workflows/testes.yml)
-![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Testes](https://img.shields.io/badge/testes-10%20passando-2ea44f)
 ![Licença](https://img.shields.io/badge/licença-MIT-blue)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
