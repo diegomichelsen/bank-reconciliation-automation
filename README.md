@@ -78,6 +78,7 @@ O painel fica em `docs/index.html` e funciona offline. Configuração e publica�
 | [Regras e resultados](docs/regras.md) | regras de negócio, critérios e resultados completos |
 | [Operação](docs/operacao.md) | instalação, configuração, publicação e caminho até a produção |
 | [Contexto](docs/contexto.md) | o problema em detalhe e a visão geral (PT e EN) |
+| [Segurança](SECURITY.md) | como avisar uma falha e o que protege o projeto |
 | [Como contribuir](CONTRIBUTING.md) | ambiente, verificações e padrão de commits |
 | [Changelog](CHANGELOG.md) | histórico de mudanças |
 

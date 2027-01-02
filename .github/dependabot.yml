@@ -1,0 +1,25 @@
+# Atualizações de dependências por pull request, uma vez por mês e agrupadas.
+# Correções de segurança não esperam o mês: chegam assim que o alerta aparece (com os alertas do Dependabot ativos).
+version: 2
+updates:
+  - package-ecosystem: uv          # requirements*.in → requirements*.txt (uv pip compile)
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7              # espera 7 dias para evitar versões recém-publicadas com problema
+    groups:
+      python:
+        patterns: ["*"]
+    commit-message:
+      prefix: "chore(deps)"
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "ci(deps)"
