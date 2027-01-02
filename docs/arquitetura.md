@@ -31,12 +31,12 @@ flowchart LR
 ├── tests/test_conciliacao.py   # testes das regras de negócio
 ├── data/                       # erp.csv · extrato.csv · ajustes.csv · planilha_financeira.xlsx
 ├── docs/                       # painel (index.html), resultado.json e demo.gif
-└── .github/workflows/          # execução diária + testes
+└── .github/workflows/          # execução diária, testes e release
 ```
 
 ## Qualidade e confiabilidade
-- **7 testes automatizados** (`pytest`) cobrindo conciliação exata, aproximação, valor e data divergentes, duplicidade, ausências nos dois lados e reutilização de lançamento.
-- **CI:** os testes rodam antes de cada execução agendada. Se falharem, a conciliação não roda.
+- **10 testes automatizados** (`pytest`) cobrindo conciliação exata, aproximação, valor e data divergentes, duplicidade, ausências nos dois lados e reutilização de lançamento.
+- **CI:** os testes rodam em cada push e pull request e antes de cada execução agendada. Se falharem, a conciliação não roda.
 - **Validação de entrada:** colunas obrigatórias e linhas inválidas são tratadas e registradas no log.
 - **Reprodutibilidade:** dados de demonstração gerados com seed fixa (`src/gerar_dados.py`).
 - **Segurança básica:** nenhuma credencial no código; tudo por variável de ambiente ou *secret* do GitHub.
