@@ -3,7 +3,7 @@
 [← Voltar ao README](../README.md)
 
 ## Rodando na sua máquina
-Pré-requisito: Python 3.10+.
+Pré-requisito: Python 3.11+.
 ```bash
 git clone https://github.com/diegomichelsen/bank-reconciliation-automation.git
 cd bank-reconciliation-automation
