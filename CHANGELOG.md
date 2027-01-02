@@ -4,6 +4,14 @@ Mudanças relevantes deste projeto. O formato segue o [Keep a Changelog](https:/
 
 ## Não lançado
 
+### Adicionado
+
+- Política de segurança em `SECURITY.md`, atualizações pelo Dependabot e regra pronta para proteger a `main` em `.github/rulesets/main.json` (2027-01-02).
+
+### Alterado
+
+- Actions do GitHub atualizadas para as versões atuais (2027-01-02).
+
 ## [1.0.0] - 2027-01-02
 
 ### Adicionado
